@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-11-28 07:58:50 UTC
+# Last update: 2026-12-01 02:28:46 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       39817
+# Total valid domains:       39874
 # Duplicate entries removed: 8
 # Invalid lines filtered:    6
 # -------------------------------------------
@@ -1270,6 +1270,7 @@
 ||amsamazon.cz^
 ||amscrypto.com^
 ||amsere.de^
+||amsglobalhub.com^
 ||amsterdamluxe.com^
 ||amsterdamout.store^
 ||amstokens.io^
@@ -1538,6 +1539,7 @@
 ||antissocialsocialclub.net^
 ||antmineroutlet.com^
 ||antminertech.com^
+||antoelektro.com^
 ||antonellaalbasini.com^
 ||antonjuul.com^
 ||antrag-kredite-sofort.com^
@@ -3113,6 +3115,7 @@
 ||bayerischegeschenke.com^
 ||bayerischeu.de^
 ||bayernherrenmode.de^
+||bayernmanufaktur.de^
 ||bayerwald-heizoel.de^
 ||bayreuth-boutique.de^
 ||bayro-markt.com^
@@ -4099,6 +4102,7 @@
 ||bioweingutlenikoz.shop^
 ||biowiin-klompfer.shop^
 ||biowurm.at^
+||bioxstefansale.com^
 ||bioxtrim.com^
 ||biozentrolo.shop^
 ||birao.de^
@@ -4243,6 +4247,7 @@
 ||biwakstern.com^
 ||biwbcu.top^
 ||bixfin.com^
+||biyostefanhub.shop^
 ||biz-tallk.com^
 ||bizarrebargainbazaar.com^
 ||bizcox.net^
@@ -5698,6 +5703,7 @@
 ||cartsaga.com^
 ||carupgradezone.com^
 ||carvanamarkt.com^
+||carvenexa.shop^
 ||carvina.com^
 ||carvordenio.com^
 ||carygift.com^
@@ -5873,6 +5879,7 @@
 ||celebsproviders.com^
 ||celerity147.shop^
 ||celerystress.com^
+||celesoraclothing.shop^
 ||celeste-botanicals.com^
 ||celestiar.uk^
 ||celevibe.com^
@@ -6369,6 +6376,7 @@
 ||civiletexas.com^
 ||civiliank.com^
 ||ciyuanshijie.com^
+||cjforstservicekg.at^
 ||cjudelo.shop^
 ||cjuuri.shop^
 ||cjyckgpp.shop^
@@ -7522,6 +7530,7 @@
 ||d-rock.at^
 ||d-ticket.su^
 ||d18vlm84xom7v8.cloudfront.net^
+||d1beiu9outqwje.cloudfront.net^
 ||d2jeansdaily.com^
 ||da-boutique.com^
 ||daashop.top^
@@ -8035,6 +8044,7 @@
 ||defahrradkomponenten.com^
 ||defahrradrabatt.com^
 ||defahrrads.com^
+||defendnow.lathelyc.shop^
 ||deffigallery.com^
 ||defindopro.co^
 ||definitelye.com^
@@ -9628,6 +9638,7 @@
 ||edeka24de.com^
 ||edelina.de^
 ||edelitedrugs.com^
+||edeljoy.com^
 ||edelkakao.com^
 ||edelkatzenzucht.com^
 ||edelridstore.com^
@@ -10091,6 +10102,7 @@
 ||eluxeoutlet.de^
 ||eluxuryonline.com^
 ||elvamat.com^
+||elvarico.com^
 ||elveant.com^
 ||elwods.store^
 ||elwomis.de^
@@ -10461,6 +10473,7 @@
 ||eshop.sintech.cn^
 ||eshop.stonebournea.com^
 ||eshop.vailmere.com^
+||eshop.yestonby.com^
 ||eshop6v.tk^
 ||eshops.lol^
 ||eshopsmartonline.com^
@@ -11135,6 +11148,7 @@
 ||fallible.top^
 ||fallinof.com^
 ||fallular.top^
+||falmerino.com^
 ||faltengarten.com^
 ||falthammer-markt.com^
 ||falzoro.de^
@@ -13387,6 +13401,7 @@
 ||genussfrei.com^
 ||genusskeller.com^
 ||genusskoarlo.shop^
+||genusskorb.shop^
 ||genussnutz.com^
 ||genusstropf.com^
 ||genzfshop.com^
@@ -15136,6 +15151,7 @@
 ||hebecar.shop^
 ||hebeos.de^
 ||hebewerkzeuge.com^
+||hechtkloth-brennholz.com^
 ||hechurupa.com^
 ||heckenscherede.com^
 ||heckenscherenbillig.com^
@@ -15306,6 +15322,7 @@
 ||heiztechnik-shop.com^
 ||heiztop.de^
 ||heiztrends.de^
+||heizundhaushalt.shop^
 ||heizung-deutschland.org^
 ||heizungazug.de^
 ||heizungersatzteile.com^
@@ -15549,6 +15566,7 @@
 ||hidra-pool.com^
 ||hierarchyi.com^
 ||hierarchyk.com^
+||hifendieb.com^
 ||hifi-experten.com^
 ||hifistudioroma.com^
 ||hig-finance.com^
@@ -16953,6 +16971,7 @@
 ||insolvenz-veit.de^
 ||insolvenz-verkauf.net^
 ||insolvenz.veit-kanzlei.de^
+||insolvenzrecht-aktiv.de^
 ||insolvenzrecht-rick.de^
 ||insolvenzrecht-rieger.de^
 ||insolvenzverwalter-frenzel.de^
@@ -17984,6 +18003,7 @@
 ||kalkstore.com^
 ||kallieswelpen.com^
 ||kallisteremeurl.com^
+||kalmm.de^
 ||kalohia.de^
 ||kaltesholz.com^
 ||kaltesholz.de^
@@ -18061,6 +18081,7 @@
 ||kanzlei-guehmann.de^
 ||kanzlei-helmut-kuhn.de^
 ||kanzlei-hornberger.de^
+||kanzlei-im-rottal.de^
 ||kanzlei-niva.de^
 ||kanzlei-ra.net^
 ||kanzlei-roth.org^
@@ -18570,6 +18591,8 @@
 ||kirchenmusik-mhl.de^
 ||kircherto.shop^
 ||kirchimova.xyz^
+||kirchner-angebote.net^
+||kirchner-bestand.net^
 ||kirchner-kollegen.com^
 ||kirchner-rechtsanwaelte.de^
 ||kirchner-reifenversand.shop^
@@ -18909,6 +18932,7 @@
 ||koenigssee-uhrmanufaktur.de^
 ||koenigsthal.de^
 ||koenigzeit.co^
+||koepenicker-rechtsanwaelte.de^
 ||koerbchen-wieno.shop^
 ||koffeuor.shop^
 ||kofireisen.com^
@@ -19764,6 +19788,7 @@
 ||leevitox.shop^
 ||leevjede.shop^
 ||leezy-berlin.de^
+||lefaya.de^
 ||legalcrypptoearningfx.com^
 ||legalhighlabs.com^
 ||legalnitsche.de^
@@ -20556,7 +20581,6 @@
 ||loopearplugs.at^
 ||loopearplugsosterreich.com^
 ||looplandrecords.com^
-||looseice.com^
 ||loosekateboard.com^
 ||looseknives.com^
 ||loosepantsofficial.com^
@@ -20809,6 +20833,7 @@
 ||lucyclara.com^
 ||lucyjoes.com^
 ||ludoloveov.pics^
+||ludwig-panholzl.com^
 ||ludwigmaria.at^
 ||ludwigmode.de^
 ||ludwimschroeder.com^
@@ -21308,6 +21333,7 @@
 ||mannheimmodehaus.com^
 ||mannoliaheminredning.com^
 ||mannstil.com^
+||mannsuhr.com^
 ||manoloblahnik-osterreich.com^
 ||manonjipnzz.com^
 ||manorchfr.com^
@@ -21405,6 +21431,7 @@
 ||marineausstattung.com^
 ||marinepartde.com^
 ||marinepartdepots.com^
+||marinerproworks.com^
 ||marionmaurer.com^
 ||mariostoppani.it^
 ||mariov5.sg-host.com^
@@ -22144,6 +22171,7 @@
 ||merrellschuhe.de^
 ||merrellshoes.store^
 ||merrelosterreich.com^
+||merrinford.com^
 ||merrylco.com^
 ||mersse.com^
 ||mertcanbaba.com^
@@ -22160,6 +22188,7 @@
 ||messenwahlwerkstatt.com^
 ||messer-online-de.com^
 ||messer-onsaleshop.com^
+||messerkeybase.com^
 ||messershop24.com^
 ||messgerateprofi.com^
 ||messpotli.com^
@@ -23671,6 +23700,7 @@
 ||national-bicycle.com^
 ||nationalstemcellbank.org^
 ||nativediscount.com^
+||nativie.de^
 ||natoriwomen.com^
 ||nattelle.com^
 ||nattoubabyspielzeug.com^
@@ -24867,6 +24897,7 @@
 ||offer-swimsuit.com^
 ||offer-v6-new.hatme.de^
 ||offer-voguesale.com^
+||offer.crebally.com^
 ||offer.fanyil.com^
 ||offer.hatme.de^
 ||offeraccessories.com^
@@ -25594,6 +25625,7 @@
 ||orange-ltd.org^
 ||oranix-de.myshopify.com^
 ||oranza.de^
+||orbalife.com^
 ||orbancitystyles.com^
 ||orbanicsport.com^
 ||orchair.top^
@@ -25708,6 +25740,7 @@
 ||ortovoxs.at^
 ||ortovoxs.de^
 ||ortovoxsport.com^
+||ortsale-eu.com^
 ||orvethatm.com^
 ||orvynwien.com^
 ||orykas.de^
@@ -28302,6 +28335,7 @@
 ||radsporttrikotoutlet.de^
 ||radteamtrikots.com^
 ||radteil.de^
+||radteile.com^
 ||radteiledeal.com^
 ||radtke-reifen.com^
 ||radtourmitthule.de^
@@ -28543,6 +28577,7 @@
 ||rebeckabohlin.com^
 ||rebelssaints.com^
 ||reber-handel.de^
+||rebocas.de^
 ||rebora.net^
 ||rebora.nl^
 ||rebornbabydeutschland.de^
@@ -29063,7 +29098,9 @@
 ||revivegospel.com^
 ||revivse.shop^
 ||revnuhelter.com^
+||revoltboxers.de^
 ||revoltmode.com^
+||revoltunderwear.com^
 ||revolution-us.shop^
 ||revolutionraceapps.com^
 ||revolutionracecam.com^
@@ -29219,6 +29256,7 @@
 ||rigginghardwareshop.com^
 ||rightie.xyz^
 ||rigmorkarlsen.com^
+||rigox.de^
 ||rihhlkuk.shop^
 ||rihilozavoradvisorynet.digital^
 ||riiokya.shop^
@@ -29912,6 +29950,7 @@
 ||sale-toy.com^
 ||sale-toysstore.com^
 ||sale.birkenstockeu.com^
+||sale.diytoolsweb.com^
 ||sale.hokaozshop.com^
 ||sale.orunning.shop^
 ||sale.salostyle.com^
@@ -30290,6 +30329,7 @@
 ||satisfiedfurniture.com^
 ||sators.de^
 ||satshops-stuttgarts.com^
+||sattelbislenkertasche.shop^
 ||sattelstutzen.com^
 ||satuff.com^
 ||satuns.de^
@@ -30451,6 +30491,7 @@
 ||schleifmuehlgasse.at^
 ||schleiftrenntechnik.com^
 ||schloss-pichler.at^
+||schloss-rheingau.com^
 ||schloss.pavlik24.at^
 ||schlosser.hnk-24.pro^
 ||schlosser.werbe-koc.at^
@@ -30757,6 +30798,7 @@
 ||sebastian-stenzel.de^
 ||sebastiankoth.de^
 ||sebastianmicale.com^
+||sebastianprohaskaa.com^
 ||sebhy.online^
 ||sebraof.com^
 ||seccshop.com^
@@ -32834,6 +32876,7 @@
 ||staud.clothing^
 ||staud.co.at^
 ||stauddeutschland.com^
+||stayspicedoutlet.com^
 ||staywild-jewelry.com^
 ||stclik.com^
 ||stdodo.com^
@@ -33055,6 +33098,7 @@
 ||store.aldenross.com^
 ||store.birkvsale.com^
 ||store.birkxsale.com^
+||store.calverivani.com^
 ||store.dalecrofton.com^
 ||store.dealofferix.com^
 ||store.dobot.cc^
@@ -34085,6 +34129,7 @@
 ||tcomplex.de^
 ||tcr-international.org^
 ||tcrochet.com^
+||tcwanujm.it.com^
 ||tderby.top^
 ||tdxsz.com^
 ||te-led.cloud^
@@ -34654,6 +34699,7 @@
 ||theurbenieus.com^
 ||theusbicycle.com^
 ||theusoutdoor.com^
+||thevenenengel.shop^
 ||theviddeal.com^
 ||thevogueproshop.com^
 ||thewalt-streaming-service.rapidyshop.net^
@@ -34797,6 +34843,7 @@
 ||tierbsedarfwienhub.shop^
 ||tiere.at^
 ||tierfriedhof-kamps.de^
+||tiergeschenk.com^
 ||tierhandlungszuchter.com^
 ||tierheimweisz.com^
 ||tierleckerli.com^
@@ -34890,6 +34937,7 @@
 ||tischprofi.com^
 ||tischsalesshop.com^
 ||tischset.at^
+||tischtennisantischundplatte.deals^
 ||tistbike.top^
 ||titan-nxl.myshopify.com^
 ||titaneking.com^
@@ -34915,6 +34963,7 @@
 ||tjrtcbsbq.com^
 ||tk-deburncalories.shop^
 ||tk-kalorienverbrennen.help^
+||tk-perform.de^
 ||tkeesdeutschland.com^
 ||tkeesdeutschland.de^
 ||tkensure.top^
@@ -34989,6 +35038,7 @@
 ||toijoshd.com^
 ||toipferkunst.shop^
 ||toitious.top^
+||tokaiteiosport.com^
 ||tokbit.site^
 ||tokblog.site^
 ||tokeal.shop^
@@ -35279,6 +35329,7 @@
 ||topyieldoptions.online^
 ||toqpatent.com^
 ||toquenaro.com^
+||torabschaltung.com^
 ||torantriebemarkt.de^
 ||toratoe.com^
 ||torbeschlagestobgriffe.com^
@@ -36390,6 +36441,7 @@
 ||usepicsurfing.com^
 ||user-friendlyequipment.com^
 ||user-friendlyknife.com^
+||user.lbinternational.pro^
 ||user.portal-zone.org^
 ||usfadmerge.com^
 ||usfairwayfinesse.com^
@@ -36601,6 +36653,7 @@
 ||uwe-wedemeier.de^
 ||uwrak.live^
 ||uwum.shop^
+||uwycghjksnklg.shop^
 ||uwzrxu.top^
 ||uxceller.com^
 ||uxkvjfer.shop^
@@ -37123,6 +37176,7 @@
 ||victoroutlet.de^
 ||victorybuyin.com^
 ||victoryshop.shop^
+||victostore.com^
 ||vidageneral.com^
 ||vidalivi.com^
 ||vidaserenahogar.com^
@@ -37897,6 +37951,7 @@
 ||warmlifes.com^
 ||warmlivingroom.com^
 ||warmood.ch^
+||warmquell.de^
 ||warmsettle.com^
 ||warmtccident.com^
 ||warmthota.com^
@@ -38774,6 +38829,7 @@
 ||wood-art-germany.de^
 ||wood-ohanlon.com^
 ||woodbrezany.com^
+||woodea.co^
 ||woodelivo.com^
 ||woodenelse.com^
 ||woodensbag.shop^
@@ -39738,6 +39794,7 @@
 ||zorenzo-store.shop^
 ||zorilenta.com^
 ||zornni.com^
+||zorvini.com^
 ||zotatees.com^
 ||zotuour.com^
 ||zouiexpress.com^
