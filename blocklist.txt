@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-01 02:28:46 UTC
+# Last update: 2026-12-02 02:55:31 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       39874
+# Total valid domains:       39905
 # Duplicate entries removed: 8
 # Invalid lines filtered:    6
 # -------------------------------------------
@@ -233,6 +233,7 @@
 ||abodeena.com^
 ||abodeene.com^
 ||abolder.com^
+||abostorno.com^
 ||aboukide.shop^
 ||aboutbeingold.com^
 ||aboutdecoratehome.com^
@@ -622,6 +623,7 @@
 ||agogland.top^
 ||agowest.com^
 ||agrarbedarfshop.com^
+||agrargebraucht.de^
 ||agrarhaustier.com^
 ||agrarstarz.shop^
 ||agreead.top^
@@ -1813,6 +1815,7 @@
 ||area.aicnxedge.com^
 ||area.allistonwstbry.org^
 ||area.bitnixer.net^
+||area.timberlineplus.com^
 ||areatrading.io^
 ||aredfoods.com^
 ||aredpoook.com^
@@ -3928,6 +3931,7 @@
 ||bikegearsupply.com^
 ||bikehandel.com^
 ||bikehelfer.com^
+||bikehelmlab.com^
 ||bikeheros.shop^
 ||bikehosesrabatt.com^
 ||bikehubde.com^
@@ -6971,6 +6975,7 @@
 ||conywelpen.de^
 ||coodec.com^
 ||coodoostore.shop^
+||coofandy.de^
 ||coofindy.com^
 ||coogle.at^
 ||cooho.de^
@@ -7125,6 +7130,7 @@
 ||cottonwears.com^
 ||couchtischeschranke.com^
 ||counroshop.top^
+||countboxsl.com^
 ||countecho.com^
 ||counterpain.net^
 ||counterpartw.com^
@@ -7869,6 +7875,7 @@
 ||de.mahertech24.com^
 ||de.mammotion.com^
 ||de.markusdrueppel.com^
+||de.miniolie.com^
 ||de.moravon.com^
 ||de.mysalights.com^
 ||de.nbynicole.com^
@@ -10528,6 +10535,7 @@
 ||essenundgenuss.com^
 ||essgruppenprada.de^
 ||essl-rucksack.shop^
+||essorcredit.com^
 ||esszimmerery.com^
 ||establishapparel.com^
 ||establishg.com^
@@ -11732,6 +11740,7 @@
 ||financialpronews.com^
 ||financleguarantycoporation.com^
 ||finanz-schnell.de^
+||finanz.at-kundenportal.cc^
 ||finanz.on-aktualisierung.cc^
 ||finanzamt-familienbeihilfe-at.com^
 ||finanzaufsichtsbehoerde.com^
@@ -17955,6 +17964,7 @@
 ||kaffee-paradies.net^
 ||kaffee-teeshopde.com^
 ||kaffeeaktionen.com^
+||kaffeealltagdrinks.com^
 ||kaffeealternative.de^
 ||kaffeeangebote.com^
 ||kaffeebrauer.com^
@@ -18051,6 +18061,8 @@
 ||kammerjaeger-notruf.at^
 ||kammerjaeger24h.at^
 ||kammerjaeger7d.at^
+||kampbrunn-kredit.at^
+||kampbrunnonline.at^
 ||kamsfgeco.shop^
 ||kamudani.com^
 ||kamuhane.com^
@@ -19089,6 +19101,7 @@
 ||krazestore.com^
 ||krazione.com^
 ||krdsiq.info^
+||kreativbymine-bergkamen.de^
 ||kreative-zukunft.com^
 ||kreativmitwolle.com^
 ||kreativperlen.com^
@@ -19641,6 +19654,7 @@
 ||lauregorriz.com^
 ||laurencesabalza.com^
 ||laurenebeherec.com^
+||laurenmoda.com^
 ||laurentquiles.com^
 ||laurenwebers.com^
 ||laurenz.top^
@@ -19952,6 +19966,7 @@
 ||lesphacocheres.com^
 ||lessismoro.shop^
 ||lessyg.shop^
+||lestyleonline.com^
 ||let-glam.com^
 ||letefly.com^
 ||leteniy.com^
@@ -20081,6 +20096,7 @@
 ||lidsone.com^
 ||lidstore.shop^
 ||liebeart.de^
+||liebehaustiere24.com^
 ||liebelibelle.de^
 ||liebenwor.shop^
 ||liebes-decke.de^
@@ -20169,6 +20185,7 @@
 ||lightzeys.shop^
 ||lignatok.shop^
 ||lignocolor.shop^
+||lignuculur.com^
 ||lihi3.com^
 ||likablesunny.com^
 ||likablew.com^
@@ -20277,6 +20294,7 @@
 ||link.vilaclosa.com^
 ||linkdamenuhren.de^
 ||linkglobalcargo.com^
+||linklock.glycdolt.shop^
 ||linksgerecht.at^
 ||linodo.de^
 ||linoveroshop.com^
@@ -20380,6 +20398,7 @@
 ||liveprimefs.com^
 ||liveprmf.com^
 ||liverecy.com^
+||liveshopli.com^
 ||livesmarttrades.online^
 ||livetimee.com^
 ||livetradeprofits.com^
@@ -21125,6 +21144,7 @@
 ||magentaappat.top^
 ||magentashelf.com^
 ||mageshapi.com^
+||maghalterung.com^
 ||magic-fishhook.com^
 ||magic-garment.com^
 ||magiccn90.com^
@@ -21291,6 +21311,7 @@
 ||mamanbebetendresso.shop^
 ||mamani.at^
 ||mamapapayad.com^
+||mamazeit.shop^
 ||mambojamboaruba.com^
 ||mammabump.de^
 ||mammalo.shop^
@@ -21812,6 +21833,7 @@
 ||medicalbasic.de^
 ||medicalsupportsale.com^
 ||medicamententreparticulier.com^
+||medicglp.at^
 ||medicine73.com^
 ||medicineronline.net^
 ||medicnfousa.top^
@@ -22153,6 +22175,7 @@
 ||mernodentoatm.com^
 ||merovelia.com^
 ||merovia.de^
+||merovixart.com^
 ||meroycollection.store^
 ||merrachi-de.com^
 ||merrell-austria.com^
@@ -26553,6 +26576,7 @@
 ||pelletsgeschaft.com^
 ||pelletwerk.com^
 ||pelletwerk.eu^
+||pelletwinter.store^
 ||pellina.shop^
 ||peloft.shop^
 ||pelopel.com^
@@ -28962,6 +28986,7 @@
 ||remote-rpo-at.com^
 ||remotejobseu.site^
 ||remoteonlinehub.com^
+||remove-bg.net^
 ||removean.top^
 ||renaissancepartners.org^
 ||renatehilfe.com^
@@ -32052,6 +32077,7 @@
 ||smilestyle.at^
 ||smilewallpapersell.com^
 ||smilinglyear.com^
+||smirtwool.com^
 ||smiss-training.at^
 ||smitbio.com^
 ||smitdeals.de^
@@ -32740,6 +32766,7 @@
 ||spydiscount24.com^
 ||spyshop.at^
 ||spyxe.de^
+||spzkshop.com^
 ||squamise.top^
 ||squamsion.top^
 ||squarespaceshop.com^
@@ -33107,6 +33134,7 @@
 ||store.jorbray.com^
 ||store.kestrelby.com^
 ||store.kingslora.com^
+||store.lorvidora.com^
 ||store.mavelimira.com^
 ||store.minisforum.de^
 ||store.miremonta.com^
@@ -34924,6 +34952,7 @@
 ||tiptofrozon.shop^
 ||tiraloshop.com^
 ||tirolosh.shop^
+||tirrauno.com^
 ||tirronovastyle.shop^
 ||tirsportifarmebest.com^
 ||tisch-discount.com^
@@ -35599,6 +35628,7 @@
 ||trapple.de^
 ||trapstaraustria.at^
 ||traum-moden.com^
+||traum-urlaube.com^
 ||traumfloorshop.com^
 ||traumgarten.latahalcom.shop^
 ||traumgirlanden.shop^
@@ -36865,6 +36895,7 @@
 ||vegarpedersen.com^
 ||vegetationk.com^
 ||vehicleaftermarketpart.com^
+||vehicleinspectr.com^
 ||vehiclepartmart.com^
 ||vehicles-onsale.com^
 ||veilwellness.com^
