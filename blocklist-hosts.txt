@@ -143,6 +143,7 @@
 0.0.0.0 7gdrh9ip2p1.tipicodeco.nl
 0.0.0.0 7k9lod.com
 0.0.0.0 7spiceoz.shop
+0.0.0.0 818tool.com
 0.0.0.0 85-bktrade.com
 0.0.0.0 88-films.myshopify.com
 0.0.0.0 8826.amazoncoin.su
@@ -2341,6 +2342,7 @@
 0.0.0.0 austrianmint-traderzone.com
 0.0.0.0 austriansolar.at
 0.0.0.0 austriaroad.shop
+0.0.0.0 austriatool.com
 0.0.0.0 austropoole.shop
 0.0.0.0 ausverkauf-ch.com
 0.0.0.0 ausverkaufreich.com
@@ -7284,6 +7286,7 @@
 0.0.0.0 cropana.net
 0.0.0.0 crossfit-kempten.de
 0.0.0.0 crossine.top
+0.0.0.0 crossoversea.com
 0.0.0.0 crosstourer.at
 0.0.0.0 crotpe.com
 0.0.0.0 crown-re.com
@@ -9104,6 +9107,7 @@
 0.0.0.0 draht-esel.com
 0.0.0.0 draht-esel.net
 0.0.0.0 drahtloseenergie.com
+0.0.0.0 drahtundkabel.de
 0.0.0.0 drakegarden.shop
 0.0.0.0 drakobra.com
 0.0.0.0 dramatice.com
@@ -9160,6 +9164,7 @@
 0.0.0.0 dreodeutschland.com
 0.0.0.0 dreoosterreich.com
 0.0.0.0 dreoshop.shop
+0.0.0.0 dresden-modehaus.de
 0.0.0.0 dresdenboutique.com
 0.0.0.0 dresdenmodehaus.de
 0.0.0.0 dresdensein.com
@@ -11680,6 +11685,7 @@
 0.0.0.0 fihrradteile.com
 0.0.0.0 fiinkostkaefer.com
 0.0.0.0 filafarmde.shop
+0.0.0.0 filamentwerk.shop
 0.0.0.0 filamniceent.com
 0.0.0.0 filamonia.de
 0.0.0.0 fildaxcapital.com
@@ -15012,6 +15018,7 @@
 0.0.0.0 haushalts-elektro.de
 0.0.0.0 haushalts-fuchs.de
 0.0.0.0 haushalts-hit.de
+0.0.0.0 haushaltsgeraete-hamburg.de
 0.0.0.0 haushaltsgeraete-profis.de
 0.0.0.0 haushaltsgeraete24.at
 0.0.0.0 haushaltsheizung.com
@@ -16737,6 +16744,7 @@
 0.0.0.0 imadjassem.com
 0.0.0.0 imaginationh.com
 0.0.0.0 imaginationsfurniture.com
+0.0.0.0 imaginixt.com
 0.0.0.0 imaginte.com
 0.0.0.0 imagleisur.net
 0.0.0.0 imarketslivefx.com
@@ -17443,6 +17451,7 @@
 0.0.0.0 jardensofficial.com
 0.0.0.0 jardinerieprohouse.com
 0.0.0.0 jardinovano.com
+0.0.0.0 jardipest.com
 0.0.0.0 jasminecrafts.store
 0.0.0.0 jassieline.com
 0.0.0.0 javanit.myshopify.com
@@ -18051,6 +18060,7 @@
 0.0.0.0 kammerjaeger24h.at
 0.0.0.0 kammerjaeger7d.at
 0.0.0.0 kampbrunn-kredit.at
+0.0.0.0 kampbrunnkredit.at
 0.0.0.0 kampbrunnonline.at
 0.0.0.0 kamsfgeco.shop
 0.0.0.0 kamudani.com
@@ -18069,13 +18079,13 @@
 0.0.0.0 kankenbageu.com
 0.0.0.0 kantar.tv
 0.0.0.0 kantescharf.com
+0.0.0.0 kanthara-tasche.de
 0.0.0.0 kantonalfinanz.net
 0.0.0.0 kantonvest.com
 0.0.0.0 kanu-meppen.de
 0.0.0.0 kanuonlineshop.com
 0.0.0.0 kanvada.com
 0.0.0.0 kanziii.net
-0.0.0.0 kanzlei-baldtschun.net
 0.0.0.0 kanzlei-coga.de
 0.0.0.0 kanzlei-dahlmanns-witten.de
 0.0.0.0 kanzlei-focken.de
@@ -18090,6 +18100,7 @@
 0.0.0.0 kanzlei-zimmermann-partner.com
 0.0.0.0 kanzleiklaus.de
 0.0.0.0 kanzleitreuhand.com
+0.0.0.0 kanzleiwegner-magdeburg.de
 0.0.0.0 kaodasuan.shop
 0.0.0.0 kaperes.com
 0.0.0.0 kapes-agency.com
@@ -18185,6 +18196,7 @@
 0.0.0.0 katparrmackintosh.com
 0.0.0.0 katrin-hugenberg.shop
 0.0.0.0 katrinawcares.com
+0.0.0.0 katsurakitchen.de
 0.0.0.0 katzenberger-autoreifen.com
 0.0.0.0 katzenliebling.com
 0.0.0.0 katzenmarke.at
@@ -18224,6 +18236,7 @@
 0.0.0.0 kaufica.de
 0.0.0.0 kaufkaiser.de
 0.0.0.0 kaufkaskade24.de
+0.0.0.0 kaufkollektiv.com
 0.0.0.0 kauflaand.shop
 0.0.0.0 kaufland-malls.com
 0.0.0.0 kaufland-partnerschaft.vip
@@ -19096,6 +19109,7 @@
 0.0.0.0 kreativperlen.com
 0.0.0.0 kreativtravel.de
 0.0.0.0 kreativwandshop.com
+0.0.0.0 kreativwerk87.shop
 0.0.0.0 krebber-juwelier.shop
 0.0.0.0 krebss.de
 0.0.0.0 krechtinger.de
@@ -19442,6 +19456,7 @@
 0.0.0.0 lamict.com
 0.0.0.0 lamiva.de
 0.0.0.0 lamoliving.com
+0.0.0.0 lamores.de
 0.0.0.0 lamp-center.com
 0.0.0.0 lamp-hotsale.com
 0.0.0.0 lamp-laboratory.com
@@ -21717,6 +21732,7 @@
 0.0.0.0 maytenstudio.com
 0.0.0.0 maytoven.com
 0.0.0.0 mazimporom.com
+0.0.0.0 mazineapparel.shop
 0.0.0.0 mazobuylove.site
 0.0.0.0 mazoncash.com
 0.0.0.0 mazopllc.site
@@ -26114,7 +26130,6 @@
 0.0.0.0 ovonas-x.com
 0.0.0.0 ovorthemoon.shop
 0.0.0.0 ovorymarket.shop
-0.0.0.0 ovrise.com
 0.0.0.0 ovrtkbndit.com
 0.0.0.0 ovura-store.com
 0.0.0.0 ovxh.schimmelpeter.cz
@@ -26970,6 +26985,7 @@
 0.0.0.0 pinkove.com
 0.0.0.0 pinkowien.at
 0.0.0.0 pinksyra.com
+0.0.0.0 pinkyparadise.com
 0.0.0.0 pinliebe.shop
 0.0.0.0 pinowls.com
 0.0.0.0 pintaro.de
@@ -27480,6 +27496,7 @@
 0.0.0.0 preggiestore.de
 0.0.0.0 preis-zwerg.de
 0.0.0.0 preis.co.at
+0.0.0.0 preisfreude.shop
 0.0.0.0 preishaide.de
 0.0.0.0 preisrausch24.de
 0.0.0.0 preisschlager-berlin.de
@@ -32004,6 +32021,7 @@
 0.0.0.0 smallanimal.shop
 0.0.0.0 smallfreshcandle.com
 0.0.0.0 smallgolfshop.com
+0.0.0.0 smallhappying.com
 0.0.0.0 smanbub.com
 0.0.0.0 smand.store
 0.0.0.0 smangeln.de
@@ -32461,6 +32479,7 @@
 0.0.0.0 spaelspecht.com
 0.0.0.0 spakiertsen.de
 0.0.0.0 spanisch-essen.at
+0.0.0.0 spannzangenbillig.com
 0.0.0.0 spareshop.at
 0.0.0.0 sparfashion.de
 0.0.0.0 sparfuchs-vergleich.base44.app
@@ -33129,6 +33148,7 @@
 0.0.0.0 store.miremonta.com
 0.0.0.0 store.pavridora.com
 0.0.0.0 store.rensby.com
+0.0.0.0 store.roafy.com
 0.0.0.0 store.rosebournea.com
 0.0.0.0 store.savemarketed.com
 0.0.0.0 store.selvariveta.com
@@ -34931,6 +34951,7 @@
 0.0.0.0 tiniac.com
 0.0.0.0 tinkerhof.at
 0.0.0.0 tinko-versand.com
+0.0.0.0 tinlipets.com
 0.0.0.0 tinyboonde.shop
 0.0.0.0 tinylandushop.shop
 0.0.0.0 tinyplayland.com
@@ -35140,6 +35161,7 @@
 0.0.0.0 toolaboutoff.com
 0.0.0.0 toolandmaintenance.com
 0.0.0.0 toolarea-plus.com
+0.0.0.0 toolaustria.com
 0.0.0.0 toolbaldor.com
 0.0.0.0 toolbasetop.com
 0.0.0.0 toolbasetotal.com
@@ -36272,6 +36294,7 @@
 0.0.0.0 unykredit.com
 0.0.0.0 unzerfinanzpro.de
 0.0.0.0 unzshoes.top
+0.0.0.0 uoofrbv.com
 0.0.0.0 uoozy.com
 0.0.0.0 uowlband.shop
 0.0.0.0 up4profit.net
@@ -37792,6 +37815,7 @@
 0.0.0.0 vxyyiurw.shop
 0.0.0.0 vyepehijab.com
 0.0.0.0 vyjak.com
+0.0.0.0 vyklorin.com
 0.0.0.0 vylkogroup.com
 0.0.0.0 vyminnovadental.com
 0.0.0.0 vynox.de

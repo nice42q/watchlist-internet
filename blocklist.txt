@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-02 02:55:31 UTC
+# Last update: 2026-12-03 07:43:10 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       39905
+# Total valid domains:       39929
 # Duplicate entries removed: 8
 # Invalid lines filtered:    6
 # -------------------------------------------
@@ -154,6 +154,7 @@
 ||7gdrh9ip2p1.tipicodeco.nl^
 ||7k9lod.com^
 ||7spiceoz.shop^
+||818tool.com^
 ||85-bktrade.com^
 ||88-films.myshopify.com^
 ||8826.amazoncoin.su^
@@ -2352,6 +2353,7 @@
 ||austrianmint-traderzone.com^
 ||austriansolar.at^
 ||austriaroad.shop^
+||austriatool.com^
 ||austropoole.shop^
 ||ausverkauf-ch.com^
 ||ausverkaufreich.com^
@@ -7295,6 +7297,7 @@
 ||cropana.net^
 ||crossfit-kempten.de^
 ||crossine.top^
+||crossoversea.com^
 ||crosstourer.at^
 ||crotpe.com^
 ||crown-re.com^
@@ -9115,6 +9118,7 @@
 ||draht-esel.com^
 ||draht-esel.net^
 ||drahtloseenergie.com^
+||drahtundkabel.de^
 ||drakegarden.shop^
 ||drakobra.com^
 ||dramatice.com^
@@ -9171,6 +9175,7 @@
 ||dreodeutschland.com^
 ||dreoosterreich.com^
 ||dreoshop.shop^
+||dresden-modehaus.de^
 ||dresdenboutique.com^
 ||dresdenmodehaus.de^
 ||dresdensein.com^
@@ -11691,6 +11696,7 @@
 ||fihrradteile.com^
 ||fiinkostkaefer.com^
 ||filafarmde.shop^
+||filamentwerk.shop^
 ||filamniceent.com^
 ||filamonia.de^
 ||fildaxcapital.com^
@@ -15023,6 +15029,7 @@
 ||haushalts-elektro.de^
 ||haushalts-fuchs.de^
 ||haushalts-hit.de^
+||haushaltsgeraete-hamburg.de^
 ||haushaltsgeraete-profis.de^
 ||haushaltsgeraete24.at^
 ||haushaltsheizung.com^
@@ -16748,6 +16755,7 @@
 ||imadjassem.com^
 ||imaginationh.com^
 ||imaginationsfurniture.com^
+||imaginixt.com^
 ||imaginte.com^
 ||imagleisur.net^
 ||imarketslivefx.com^
@@ -17454,6 +17462,7 @@
 ||jardensofficial.com^
 ||jardinerieprohouse.com^
 ||jardinovano.com^
+||jardipest.com^
 ||jasminecrafts.store^
 ||jassieline.com^
 ||javanit.myshopify.com^
@@ -18062,6 +18071,7 @@
 ||kammerjaeger24h.at^
 ||kammerjaeger7d.at^
 ||kampbrunn-kredit.at^
+||kampbrunnkredit.at^
 ||kampbrunnonline.at^
 ||kamsfgeco.shop^
 ||kamudani.com^
@@ -18080,13 +18090,13 @@
 ||kankenbageu.com^
 ||kantar.tv^
 ||kantescharf.com^
+||kanthara-tasche.de^
 ||kantonalfinanz.net^
 ||kantonvest.com^
 ||kanu-meppen.de^
 ||kanuonlineshop.com^
 ||kanvada.com^
 ||kanziii.net^
-||kanzlei-baldtschun.net^
 ||kanzlei-coga.de^
 ||kanzlei-dahlmanns-witten.de^
 ||kanzlei-focken.de^
@@ -18101,6 +18111,7 @@
 ||kanzlei-zimmermann-partner.com^
 ||kanzleiklaus.de^
 ||kanzleitreuhand.com^
+||kanzleiwegner-magdeburg.de^
 ||kaodasuan.shop^
 ||kaperes.com^
 ||kapes-agency.com^
@@ -18196,6 +18207,7 @@
 ||katparrmackintosh.com^
 ||katrin-hugenberg.shop^
 ||katrinawcares.com^
+||katsurakitchen.de^
 ||katzenberger-autoreifen.com^
 ||katzenliebling.com^
 ||katzenmarke.at^
@@ -18235,6 +18247,7 @@
 ||kaufica.de^
 ||kaufkaiser.de^
 ||kaufkaskade24.de^
+||kaufkollektiv.com^
 ||kauflaand.shop^
 ||kaufland-malls.com^
 ||kaufland-partnerschaft.vip^
@@ -19107,6 +19120,7 @@
 ||kreativperlen.com^
 ||kreativtravel.de^
 ||kreativwandshop.com^
+||kreativwerk87.shop^
 ||krebber-juwelier.shop^
 ||krebss.de^
 ||krechtinger.de^
@@ -19453,6 +19467,7 @@
 ||lamict.com^
 ||lamiva.de^
 ||lamoliving.com^
+||lamores.de^
 ||lamp-center.com^
 ||lamp-hotsale.com^
 ||lamp-laboratory.com^
@@ -21728,6 +21743,7 @@
 ||maytenstudio.com^
 ||maytoven.com^
 ||mazimporom.com^
+||mazineapparel.shop^
 ||mazobuylove.site^
 ||mazoncash.com^
 ||mazopllc.site^
@@ -26125,7 +26141,6 @@
 ||ovonas-x.com^
 ||ovorthemoon.shop^
 ||ovorymarket.shop^
-||ovrise.com^
 ||ovrtkbndit.com^
 ||ovura-store.com^
 ||ovxh.schimmelpeter.cz^
@@ -26981,6 +26996,7 @@
 ||pinkove.com^
 ||pinkowien.at^
 ||pinksyra.com^
+||pinkyparadise.com^
 ||pinliebe.shop^
 ||pinowls.com^
 ||pintaro.de^
@@ -27491,6 +27507,7 @@
 ||preggiestore.de^
 ||preis-zwerg.de^
 ||preis.co.at^
+||preisfreude.shop^
 ||preishaide.de^
 ||preisrausch24.de^
 ||preisschlager-berlin.de^
@@ -32015,6 +32032,7 @@
 ||smallanimal.shop^
 ||smallfreshcandle.com^
 ||smallgolfshop.com^
+||smallhappying.com^
 ||smanbub.com^
 ||smand.store^
 ||smangeln.de^
@@ -32472,6 +32490,7 @@
 ||spaelspecht.com^
 ||spakiertsen.de^
 ||spanisch-essen.at^
+||spannzangenbillig.com^
 ||spareshop.at^
 ||sparfashion.de^
 ||sparfuchs-vergleich.base44.app^
@@ -33140,6 +33159,7 @@
 ||store.miremonta.com^
 ||store.pavridora.com^
 ||store.rensby.com^
+||store.roafy.com^
 ||store.rosebournea.com^
 ||store.savemarketed.com^
 ||store.selvariveta.com^
@@ -34942,6 +34962,7 @@
 ||tiniac.com^
 ||tinkerhof.at^
 ||tinko-versand.com^
+||tinlipets.com^
 ||tinyboonde.shop^
 ||tinylandushop.shop^
 ||tinyplayland.com^
@@ -35151,6 +35172,7 @@
 ||toolaboutoff.com^
 ||toolandmaintenance.com^
 ||toolarea-plus.com^
+||toolaustria.com^
 ||toolbaldor.com^
 ||toolbasetop.com^
 ||toolbasetotal.com^
@@ -36283,6 +36305,7 @@
 ||unykredit.com^
 ||unzerfinanzpro.de^
 ||unzshoes.top^
+||uoofrbv.com^
 ||uoozy.com^
 ||uowlband.shop^
 ||up4profit.net^
@@ -37803,6 +37826,7 @@
 ||vxyyiurw.shop^
 ||vyepehijab.com^
 ||vyjak.com^
+||vyklorin.com^
 ||vylkogroup.com^
 ||vyminnovadental.com^
 ||vynox.de^
