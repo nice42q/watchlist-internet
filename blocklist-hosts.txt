@@ -495,6 +495,7 @@
 0.0.0.0 advatgeous.com
 0.0.0.0 advent67.com
 0.0.0.0 adventamour.at
+0.0.0.0 adventinho.com
 0.0.0.0 adventkerzen.de
 0.0.0.0 adventuied.com
 0.0.0.0 adventumart.com
@@ -1038,6 +1039,7 @@
 0.0.0.0 alpen-malerbetrieb.de
 0.0.0.0 alpen-schlaf.com
 0.0.0.0 alpen-vest.com
+0.0.0.0 alpenberg.at
 0.0.0.0 alpenbestsattel.com
 0.0.0.0 alpenfaser.de
 0.0.0.0 alpenfluss.at
@@ -1829,6 +1831,7 @@
 0.0.0.0 aripken.de
 0.0.0.0 arisedot.com
 0.0.0.0 aristick.de
+0.0.0.0 aristow.store
 0.0.0.0 arithmeticn.com
 0.0.0.0 aritziadeutschlands.com
 0.0.0.0 aritziait.it
@@ -3460,6 +3463,7 @@
 0.0.0.0 berghotel-marlstein.de
 0.0.0.0 berghuetten-traum.de
 0.0.0.0 bergkaminholz.at
+0.0.0.0 bergluno.com
 0.0.0.0 berglust.shop
 0.0.0.0 bergmann-dusseldorf.de
 0.0.0.0 bergmann-mode.ch
@@ -4299,6 +4303,7 @@
 0.0.0.0 blastashop.com
 0.0.0.0 blattberlin.com
 0.0.0.0 blattbucht.de
+0.0.0.0 blattundglut.de
 0.0.0.0 blaudonau.com
 0.0.0.0 blaudonau.de
 0.0.0.0 blaudonu.de
@@ -5157,6 +5162,7 @@
 0.0.0.0 buntewarenwelt.com
 0.0.0.0 buntfleckshop.shop
 0.0.0.0 buntnaturfamilie.com
+0.0.0.0 buntundedel.com
 0.0.0.0 buonissimocafi.com
 0.0.0.0 bureauengros.shop
 0.0.0.0 burgmoebel.de
@@ -5624,6 +5630,7 @@
 0.0.0.0 cargobikevibe.com
 0.0.0.0 cargolooplogistics.com
 0.0.0.0 cargoze.com
+0.0.0.0 carhartt.co.at
 0.0.0.0 carharttoutletdeutschland.com
 0.0.0.0 carharttoutletdeutschland.de
 0.0.0.0 carharttsworkwear.shop
@@ -6670,6 +6677,7 @@
 0.0.0.0 cocovado.com
 0.0.0.0 codalo.de
 0.0.0.0 code-ni.com
+0.0.0.0 codegift.glycdolt.shop
 0.0.0.0 codekithub.com
 0.0.0.0 codenatura.com
 0.0.0.0 codesdaddyo.com
@@ -8670,6 +8678,7 @@
 0.0.0.0 dina-vital.de
 0.0.0.0 dincovurshop.com
 0.0.0.0 dineandservede.com
+0.0.0.0 dineiger.net
 0.0.0.0 dingesgroup.com
 0.0.0.0 diningroomyou.com
 0.0.0.0 dinnerfiresale.com
@@ -8872,6 +8881,7 @@
 0.0.0.0 dmlhrhnv.shop
 0.0.0.0 dmotruth.com
 0.0.0.0 dmours.com
+0.0.0.0 dmoutlet.de
 0.0.0.0 dmrbremsbelag.com
 0.0.0.0 dmrdyedbro.com
 0.0.0.0 dmurn.com
@@ -9365,6 +9375,7 @@
 0.0.0.0 duryoafe.shop
 0.0.0.0 dusanboldiwebstore.shop
 0.0.0.0 duschenexperte.com
+0.0.0.0 duschsysteme-de.com
 0.0.0.0 duscioadaul.club
 0.0.0.0 dustwallca.com
 0.0.0.0 dusuehl.com
@@ -10678,6 +10689,7 @@
 0.0.0.0 eurofion-group.com
 0.0.0.0 eurokak.com
 0.0.0.0 eurolend-international.com
+0.0.0.0 euromapeximport.de
 0.0.0.0 euromedicplus.com
 0.0.0.0 euromedshop.net
 0.0.0.0 euromedsonline.net
@@ -11831,6 +11843,7 @@
 0.0.0.0 finoa.ag
 0.0.0.0 finosso.com
 0.0.0.0 finova-stockholm.com
+0.0.0.0 finstergigant.com
 0.0.0.0 fintechnews.live
 0.0.0.0 fintegral.fund
 0.0.0.0 fintegral.world
@@ -12672,6 +12685,7 @@
 0.0.0.0 funccy.com
 0.0.0.0 functional-bike.com
 0.0.0.0 functoolslp.com
+0.0.0.0 funda-mosemann.de
 0.0.0.0 fundfconsult.at
 0.0.0.0 fundfennel.com
 0.0.0.0 fundgoxpro-solution.com
@@ -13174,6 +13188,7 @@
 0.0.0.0 gartenimfreienkauf.com
 0.0.0.0 gartenira.com
 0.0.0.0 gartenix.com
+0.0.0.0 gartenkant.de
 0.0.0.0 gartenkerl.de
 0.0.0.0 gartenkings.de
 0.0.0.0 gartenkraft-de.com
@@ -13563,6 +13578,7 @@
 0.0.0.0 getjewelrystore.com
 0.0.0.0 getjewelryus.com
 0.0.0.0 getjustsmile.com
+0.0.0.0 getkant.shop
 0.0.0.0 getkaveo.com
 0.0.0.0 getkibblex.com
 0.0.0.0 getkidzly.de
@@ -14468,6 +14484,7 @@
 0.0.0.0 gs-eu.com
 0.0.0.0 gsb-grosshandel.com
 0.0.0.0 gsb24.shop
+0.0.0.0 gsfediffusion.com
 0.0.0.0 gsgameun.com
 0.0.0.0 gshallmall.com
 0.0.0.0 gshandels.com
@@ -15553,6 +15570,7 @@
 0.0.0.0 hfsport.shop
 0.0.0.0 hgkzgbho.shop
 0.0.0.0 hgoobtimio.cc
+0.0.0.0 hgshackgut.at
 0.0.0.0 hhb-garten.de
 0.0.0.0 hheexpot.com
 0.0.0.0 hhvmerch.com
@@ -15707,6 +15725,7 @@
 0.0.0.0 hlene.com
 0.0.0.0 hleyshop.com
 0.0.0.0 hlhwqxe.com
+0.0.0.0 hlkeramik.com
 0.0.0.0 hlpflavouring.com
 0.0.0.0 hlprtmu.run
 0.0.0.0 hlsprt.shop
@@ -15866,6 +15885,7 @@
 0.0.0.0 holz-fleischhacker.com
 0.0.0.0 holz-hambach.com
 0.0.0.0 holz-lagerversand.de
+0.0.0.0 holz-meister24.de
 0.0.0.0 holz-pellets24.com
 0.0.0.0 holz-sales.com
 0.0.0.0 holz-waldes-holz.com
@@ -18080,6 +18100,7 @@
 0.0.0.0 kantar.tv
 0.0.0.0 kantescharf.com
 0.0.0.0 kanthara-tasche.de
+0.0.0.0 kantkitchen.de
 0.0.0.0 kantonalfinanz.net
 0.0.0.0 kantonvest.com
 0.0.0.0 kanu-meppen.de
@@ -18093,6 +18114,7 @@
 0.0.0.0 kanzlei-helmut-kuhn.de
 0.0.0.0 kanzlei-hornberger.de
 0.0.0.0 kanzlei-im-rottal.de
+0.0.0.0 kanzlei-krahforst.de
 0.0.0.0 kanzlei-niva.de
 0.0.0.0 kanzlei-ra.net
 0.0.0.0 kanzlei-roth.org
@@ -18384,6 +18406,7 @@
 0.0.0.0 keotgmbh.com
 0.0.0.0 keppey.com
 0.0.0.0 keramikkde.pro
+0.0.0.0 keramikmuse.com
 0.0.0.0 kern-recht.de
 0.0.0.0 kern-reifenversand.shop
 0.0.0.0 kernekom.com
@@ -18675,6 +18698,7 @@
 0.0.0.0 kittyfood.space
 0.0.0.0 kittykaiser.de
 0.0.0.0 kittypooll.com
+0.0.0.0 kittyrevive.com
 0.0.0.0 kitvehicle.com
 0.0.0.0 kiuf1.com
 0.0.0.0 kiwea.shop
@@ -18965,6 +18989,7 @@
 0.0.0.0 koinpux.online
 0.0.0.0 koisea.com
 0.0.0.0 koithru.com
+0.0.0.0 kokey.at
 0.0.0.0 kokomooz.shop
 0.0.0.0 kokovonknebol.shop
 0.0.0.0 kolarestaur.de
@@ -19231,6 +19256,7 @@
 0.0.0.0 kuechenmeistershop.com
 0.0.0.0 kuechesale.com
 0.0.0.0 kuederkult.com
+0.0.0.0 kuehlerpro.com
 0.0.0.0 kuehnenagel-service.de
 0.0.0.0 kuesslor.shop
 0.0.0.0 kuethe-kollegen.com
@@ -19461,6 +19487,7 @@
 0.0.0.0 lamp-hotsale.com
 0.0.0.0 lamp-laboratory.com
 0.0.0.0 lampafford.com
+0.0.0.0 lampemarkt.de
 0.0.0.0 lampenbillig.com
 0.0.0.0 lampenreich.com
 0.0.0.0 lampeplus.de
@@ -19555,6 +19582,7 @@
 0.0.0.0 largefurnituresell.com
 0.0.0.0 largeshopnew.com
 0.0.0.0 largeshoppro.com
+0.0.0.0 larorodecor.com
 0.0.0.0 larosawelpen.de
 0.0.0.0 larosawelpenhaus.com
 0.0.0.0 larrobe.com
@@ -20611,6 +20639,10 @@
 0.0.0.0 loosshy.com
 0.0.0.0 looth.net
 0.0.0.0 lootmon.com
+0.0.0.0 lopalmedfootcare.com
+0.0.0.0 lopalmedhandcare.com
+0.0.0.0 lopalmedhornhaut.com
+0.0.0.0 lopalmedstore.com
 0.0.0.0 lopgedstian.com
 0.0.0.0 loporty.shop
 0.0.0.0 lopsddf.com
@@ -23881,6 +23913,7 @@
 0.0.0.0 nemphilist.com
 0.0.0.0 nenerotor.com
 0.0.0.0 nennaefirice.com
+0.0.0.0 neo-b.ltd
 0.0.0.0 neo-ki.com
 0.0.0.0 neodore.net
 0.0.0.0 neofitk.top
@@ -24327,6 +24360,7 @@
 0.0.0.0 niturehike.com
 0.0.0.0 nituvisan.com
 0.0.0.0 niustoro-shop.shop
+0.0.0.0 niuzgfasglf.shop
 0.0.0.0 nivekco.com
 0.0.0.0 nivela.de
 0.0.0.0 nixonosterreich.at
@@ -25656,6 +25690,7 @@
 0.0.0.0 orbalife.com
 0.0.0.0 orbancitystyles.com
 0.0.0.0 orbanicsport.com
+0.0.0.0 orbisofficial.net
 0.0.0.0 orchair.top
 0.0.0.0 orchard74.com
 0.0.0.0 orcliacare.com
@@ -26646,6 +26681,7 @@
 0.0.0.0 perfumestylish.com
 0.0.0.0 perfumology.shop
 0.0.0.0 perganok.site
+0.0.0.0 pergeair.com
 0.0.0.0 pergus-data.de
 0.0.0.0 perhapsia.top
 0.0.0.0 perimetem.com
@@ -26788,6 +26824,7 @@
 0.0.0.0 pfotendepot.com
 0.0.0.0 pfotenfans.com
 0.0.0.0 pfotenglanz.shop
+0.0.0.0 pfotengut.de
 0.0.0.0 pfotenkomfort.com
 0.0.0.0 pfotenkumpols.shop
 0.0.0.0 pfotenlovo.shop
@@ -27099,7 +27136,6 @@
 0.0.0.0 playful-design.com
 0.0.0.0 playfuldisguise.com
 0.0.0.0 playfulkidzstore.com
-0.0.0.0 playfulx.com
 0.0.0.0 playmobil-online.shop
 0.0.0.0 playmobilspielzeug.com
 0.0.0.0 playstation-boomer.myshopify.com
@@ -31842,6 +31878,8 @@
 0.0.0.0 sizzle24.de
 0.0.0.0 sjbsplants.shop
 0.0.0.0 sjskelet.com
+0.0.0.0 sk-rapid.at
+0.0.0.0 sk-sturm-graz.at
 0.0.0.0 skanehome.com
 0.0.0.0 skate-erlebnis.com
 0.0.0.0 skateboard-over.com
@@ -34129,6 +34167,7 @@
 0.0.0.0 tauchflaschenschutznetz.com
 0.0.0.0 tauchsport-bayer.de
 0.0.0.0 taufketto.shop
+0.0.0.0 taupeparakeet.media
 0.0.0.0 tauschring-neuruppin.de
 0.0.0.0 tavatta.de
 0.0.0.0 tavoloni.myshopify.com
@@ -34952,6 +34991,7 @@
 0.0.0.0 tinkerhof.at
 0.0.0.0 tinko-versand.com
 0.0.0.0 tinlipets.com
+0.0.0.0 tintedpaw.com
 0.0.0.0 tinyboonde.shop
 0.0.0.0 tinylandushop.shop
 0.0.0.0 tinyplayland.com
@@ -35643,6 +35683,7 @@
 0.0.0.0 traumfloorshop.com
 0.0.0.0 traumgarten.latahalcom.shop
 0.0.0.0 traumgirlanden.shop
+0.0.0.0 traumvonrose.com
 0.0.0.0 traumwelpenzuhause.de
 0.0.0.0 traumwiese24.de
 0.0.0.0 traumwolke.shop
@@ -36274,6 +36315,8 @@
 0.0.0.0 unlimited-e159.myshopify.com
 0.0.0.0 unlockhere.com
 0.0.0.0 unpabclor.com
+0.0.0.0 unseen-studios.de
+0.0.0.0 unserdiy.com
 0.0.0.0 unsereangebote.nl
 0.0.0.0 unserstil.com
 0.0.0.0 unsmath.at
@@ -39245,6 +39288,7 @@
 0.0.0.0 xxl-handelshaus.de
 0.0.0.0 xxl-posterprint.de
 0.0.0.0 xxonnect.com
+0.0.0.0 xxqoehms.shop
 0.0.0.0 xxxlcatering.at
 0.0.0.0 xxxlutz-eu.shop
 0.0.0.0 xxxlutzfurniturepartner.com
@@ -39529,6 +39573,7 @@
 0.0.0.0 zainabchemicals.com
 0.0.0.0 zaizaigo.com
 0.0.0.0 zaladowintersale.shop
+0.0.0.0 zalando-sale.de
 0.0.0.0 zalandode.com
 0.0.0.0 zalandonline.de
 0.0.0.0 zalandoonline.de
@@ -39911,6 +39956,7 @@
 0.0.0.0 zwillingmesserverkauf.com
 0.0.0.0 zwirkstott.shop
 0.0.0.0 zwischenportal.com
+0.0.0.0 zwoodtop.com
 0.0.0.0 zxlbbyy.com
 0.0.0.0 zxmcm.com
 0.0.0.0 zxpereon.top

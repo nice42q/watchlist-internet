@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-03 07:43:10 UTC
+# Last update: 2026-12-04 08:00:47 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       39929
+# Total valid domains:       39975
 # Duplicate entries removed: 8
 # Invalid lines filtered:    6
 # -------------------------------------------
@@ -506,6 +506,7 @@
 ||advatgeous.com^
 ||advent67.com^
 ||adventamour.at^
+||adventinho.com^
 ||adventkerzen.de^
 ||adventuied.com^
 ||adventumart.com^
@@ -1049,6 +1050,7 @@
 ||alpen-malerbetrieb.de^
 ||alpen-schlaf.com^
 ||alpen-vest.com^
+||alpenberg.at^
 ||alpenbestsattel.com^
 ||alpenfaser.de^
 ||alpenfluss.at^
@@ -1840,6 +1842,7 @@
 ||aripken.de^
 ||arisedot.com^
 ||aristick.de^
+||aristow.store^
 ||arithmeticn.com^
 ||aritziadeutschlands.com^
 ||aritziait.it^
@@ -3471,6 +3474,7 @@
 ||berghotel-marlstein.de^
 ||berghuetten-traum.de^
 ||bergkaminholz.at^
+||bergluno.com^
 ||berglust.shop^
 ||bergmann-dusseldorf.de^
 ||bergmann-mode.ch^
@@ -4310,6 +4314,7 @@
 ||blastashop.com^
 ||blattberlin.com^
 ||blattbucht.de^
+||blattundglut.de^
 ||blaudonau.com^
 ||blaudonau.de^
 ||blaudonu.de^
@@ -5168,6 +5173,7 @@
 ||buntewarenwelt.com^
 ||buntfleckshop.shop^
 ||buntnaturfamilie.com^
+||buntundedel.com^
 ||buonissimocafi.com^
 ||bureauengros.shop^
 ||burgmoebel.de^
@@ -5635,6 +5641,7 @@
 ||cargobikevibe.com^
 ||cargolooplogistics.com^
 ||cargoze.com^
+||carhartt.co.at^
 ||carharttoutletdeutschland.com^
 ||carharttoutletdeutschland.de^
 ||carharttsworkwear.shop^
@@ -6681,6 +6688,7 @@
 ||cocovado.com^
 ||codalo.de^
 ||code-ni.com^
+||codegift.glycdolt.shop^
 ||codekithub.com^
 ||codenatura.com^
 ||codesdaddyo.com^
@@ -8681,6 +8689,7 @@
 ||dina-vital.de^
 ||dincovurshop.com^
 ||dineandservede.com^
+||dineiger.net^
 ||dingesgroup.com^
 ||diningroomyou.com^
 ||dinnerfiresale.com^
@@ -8883,6 +8892,7 @@
 ||dmlhrhnv.shop^
 ||dmotruth.com^
 ||dmours.com^
+||dmoutlet.de^
 ||dmrbremsbelag.com^
 ||dmrdyedbro.com^
 ||dmurn.com^
@@ -9376,6 +9386,7 @@
 ||duryoafe.shop^
 ||dusanboldiwebstore.shop^
 ||duschenexperte.com^
+||duschsysteme-de.com^
 ||duscioadaul.club^
 ||dustwallca.com^
 ||dusuehl.com^
@@ -10689,6 +10700,7 @@
 ||eurofion-group.com^
 ||eurokak.com^
 ||eurolend-international.com^
+||euromapeximport.de^
 ||euromedicplus.com^
 ||euromedshop.net^
 ||euromedsonline.net^
@@ -11842,6 +11854,7 @@
 ||finoa.ag^
 ||finosso.com^
 ||finova-stockholm.com^
+||finstergigant.com^
 ||fintechnews.live^
 ||fintegral.fund^
 ||fintegral.world^
@@ -12683,6 +12696,7 @@
 ||funccy.com^
 ||functional-bike.com^
 ||functoolslp.com^
+||funda-mosemann.de^
 ||fundfconsult.at^
 ||fundfennel.com^
 ||fundgoxpro-solution.com^
@@ -13185,6 +13199,7 @@
 ||gartenimfreienkauf.com^
 ||gartenira.com^
 ||gartenix.com^
+||gartenkant.de^
 ||gartenkerl.de^
 ||gartenkings.de^
 ||gartenkraft-de.com^
@@ -13574,6 +13589,7 @@
 ||getjewelrystore.com^
 ||getjewelryus.com^
 ||getjustsmile.com^
+||getkant.shop^
 ||getkaveo.com^
 ||getkibblex.com^
 ||getkidzly.de^
@@ -14479,6 +14495,7 @@
 ||gs-eu.com^
 ||gsb-grosshandel.com^
 ||gsb24.shop^
+||gsfediffusion.com^
 ||gsgameun.com^
 ||gshallmall.com^
 ||gshandels.com^
@@ -15564,6 +15581,7 @@
 ||hfsport.shop^
 ||hgkzgbho.shop^
 ||hgoobtimio.cc^
+||hgshackgut.at^
 ||hhb-garten.de^
 ||hheexpot.com^
 ||hhvmerch.com^
@@ -15718,6 +15736,7 @@
 ||hlene.com^
 ||hleyshop.com^
 ||hlhwqxe.com^
+||hlkeramik.com^
 ||hlpflavouring.com^
 ||hlprtmu.run^
 ||hlsprt.shop^
@@ -15877,6 +15896,7 @@
 ||holz-fleischhacker.com^
 ||holz-hambach.com^
 ||holz-lagerversand.de^
+||holz-meister24.de^
 ||holz-pellets24.com^
 ||holz-sales.com^
 ||holz-waldes-holz.com^
@@ -18091,6 +18111,7 @@
 ||kantar.tv^
 ||kantescharf.com^
 ||kanthara-tasche.de^
+||kantkitchen.de^
 ||kantonalfinanz.net^
 ||kantonvest.com^
 ||kanu-meppen.de^
@@ -18104,6 +18125,7 @@
 ||kanzlei-helmut-kuhn.de^
 ||kanzlei-hornberger.de^
 ||kanzlei-im-rottal.de^
+||kanzlei-krahforst.de^
 ||kanzlei-niva.de^
 ||kanzlei-ra.net^
 ||kanzlei-roth.org^
@@ -18395,6 +18417,7 @@
 ||keotgmbh.com^
 ||keppey.com^
 ||keramikkde.pro^
+||keramikmuse.com^
 ||kern-recht.de^
 ||kern-reifenversand.shop^
 ||kernekom.com^
@@ -18686,6 +18709,7 @@
 ||kittyfood.space^
 ||kittykaiser.de^
 ||kittypooll.com^
+||kittyrevive.com^
 ||kitvehicle.com^
 ||kiuf1.com^
 ||kiwea.shop^
@@ -18976,6 +19000,7 @@
 ||koinpux.online^
 ||koisea.com^
 ||koithru.com^
+||kokey.at^
 ||kokomooz.shop^
 ||kokovonknebol.shop^
 ||kolarestaur.de^
@@ -19242,6 +19267,7 @@
 ||kuechenmeistershop.com^
 ||kuechesale.com^
 ||kuederkult.com^
+||kuehlerpro.com^
 ||kuehnenagel-service.de^
 ||kuesslor.shop^
 ||kuethe-kollegen.com^
@@ -19472,6 +19498,7 @@
 ||lamp-hotsale.com^
 ||lamp-laboratory.com^
 ||lampafford.com^
+||lampemarkt.de^
 ||lampenbillig.com^
 ||lampenreich.com^
 ||lampeplus.de^
@@ -19566,6 +19593,7 @@
 ||largefurnituresell.com^
 ||largeshopnew.com^
 ||largeshoppro.com^
+||larorodecor.com^
 ||larosawelpen.de^
 ||larosawelpenhaus.com^
 ||larrobe.com^
@@ -20622,6 +20650,10 @@
 ||loosshy.com^
 ||looth.net^
 ||lootmon.com^
+||lopalmedfootcare.com^
+||lopalmedhandcare.com^
+||lopalmedhornhaut.com^
+||lopalmedstore.com^
 ||lopgedstian.com^
 ||loporty.shop^
 ||lopsddf.com^
@@ -23892,6 +23924,7 @@
 ||nemphilist.com^
 ||nenerotor.com^
 ||nennaefirice.com^
+||neo-b.ltd^
 ||neo-ki.com^
 ||neodore.net^
 ||neofitk.top^
@@ -24338,6 +24371,7 @@
 ||niturehike.com^
 ||nituvisan.com^
 ||niustoro-shop.shop^
+||niuzgfasglf.shop^
 ||nivekco.com^
 ||nivela.de^
 ||nixonosterreich.at^
@@ -25667,6 +25701,7 @@
 ||orbalife.com^
 ||orbancitystyles.com^
 ||orbanicsport.com^
+||orbisofficial.net^
 ||orchair.top^
 ||orchard74.com^
 ||orcliacare.com^
@@ -26657,6 +26692,7 @@
 ||perfumestylish.com^
 ||perfumology.shop^
 ||perganok.site^
+||pergeair.com^
 ||pergus-data.de^
 ||perhapsia.top^
 ||perimetem.com^
@@ -26799,6 +26835,7 @@
 ||pfotendepot.com^
 ||pfotenfans.com^
 ||pfotenglanz.shop^
+||pfotengut.de^
 ||pfotenkomfort.com^
 ||pfotenkumpols.shop^
 ||pfotenlovo.shop^
@@ -27110,7 +27147,6 @@
 ||playful-design.com^
 ||playfuldisguise.com^
 ||playfulkidzstore.com^
-||playfulx.com^
 ||playmobil-online.shop^
 ||playmobilspielzeug.com^
 ||playstation-boomer.myshopify.com^
@@ -31853,6 +31889,8 @@
 ||sizzle24.de^
 ||sjbsplants.shop^
 ||sjskelet.com^
+||sk-rapid.at^
+||sk-sturm-graz.at^
 ||skanehome.com^
 ||skate-erlebnis.com^
 ||skateboard-over.com^
@@ -34140,6 +34178,7 @@
 ||tauchflaschenschutznetz.com^
 ||tauchsport-bayer.de^
 ||taufketto.shop^
+||taupeparakeet.media^
 ||tauschring-neuruppin.de^
 ||tavatta.de^
 ||tavoloni.myshopify.com^
@@ -34963,6 +35002,7 @@
 ||tinkerhof.at^
 ||tinko-versand.com^
 ||tinlipets.com^
+||tintedpaw.com^
 ||tinyboonde.shop^
 ||tinylandushop.shop^
 ||tinyplayland.com^
@@ -35654,6 +35694,7 @@
 ||traumfloorshop.com^
 ||traumgarten.latahalcom.shop^
 ||traumgirlanden.shop^
+||traumvonrose.com^
 ||traumwelpenzuhause.de^
 ||traumwiese24.de^
 ||traumwolke.shop^
@@ -36285,6 +36326,8 @@
 ||unlimited-e159.myshopify.com^
 ||unlockhere.com^
 ||unpabclor.com^
+||unseen-studios.de^
+||unserdiy.com^
 ||unsereangebote.nl^
 ||unserstil.com^
 ||unsmath.at^
@@ -39256,6 +39299,7 @@
 ||xxl-handelshaus.de^
 ||xxl-posterprint.de^
 ||xxonnect.com^
+||xxqoehms.shop^
 ||xxxlcatering.at^
 ||xxxlutz-eu.shop^
 ||xxxlutzfurniturepartner.com^
@@ -39540,6 +39584,7 @@
 ||zainabchemicals.com^
 ||zaizaigo.com^
 ||zaladowintersale.shop^
+||zalando-sale.de^
 ||zalandode.com^
 ||zalandonline.de^
 ||zalandoonline.de^
@@ -39922,6 +39967,7 @@
 ||zwillingmesserverkauf.com^
 ||zwirkstott.shop^
 ||zwischenportal.com^
+||zwoodtop.com^
 ||zxlbbyy.com^
 ||zxmcm.com^
 ||zxpereon.top^
