@@ -65,6 +65,7 @@
 0.0.0.0 247safegenerics.com
 0.0.0.0 24apothecary.com
 0.0.0.0 24autopartsmaster.com
+0.0.0.0 24bauhandwerkerfabrik.com
 0.0.0.0 24bitcoinexchange.com
 0.0.0.0 24builds.com
 0.0.0.0 24canadianbest.com
@@ -627,7 +628,9 @@
 0.0.0.0 agriandindusupply.com
 0.0.0.0 agribean.com
 0.0.0.0 agricolaindustrial.com
+0.0.0.0 agricolesmachines.com
 0.0.0.0 agriculturi.com
+0.0.0.0 agrigrovemart.com
 0.0.0.0 agrimodul.com
 0.0.0.0 agrimodul.de
 0.0.0.0 agrindux.com
@@ -649,6 +652,7 @@
 0.0.0.0 ahealthcare.online
 0.0.0.0 ahearoursong.com
 0.0.0.0 ahlamgadgets.com
+0.0.0.0 ahoora24.com
 0.0.0.0 ahtaidu.com
 0.0.0.0 ahtavin.com
 0.0.0.0 ahyokaboutique.com
@@ -863,6 +867,7 @@
 0.0.0.0 alfresseatosummit.com
 0.0.0.0 alfurnitu.space
 0.0.0.0 alfurniture.space
+0.0.0.0 algenmenzkzh.shop
 0.0.0.0 alghalgan.com
 0.0.0.0 algopro.us
 0.0.0.0 algoproversion.com
@@ -1040,6 +1045,7 @@
 0.0.0.0 alpen-schlaf.com
 0.0.0.0 alpen-vest.com
 0.0.0.0 alpenberg.at
+0.0.0.0 alpenbergkredit.at
 0.0.0.0 alpenbestsattel.com
 0.0.0.0 alpenfaser.de
 0.0.0.0 alpenfluss.at
@@ -1538,6 +1544,7 @@
 0.0.0.0 antonjuul.com
 0.0.0.0 antrag-kredite-sofort.com
 0.0.0.0 antriebdiscount.de
+0.0.0.0 antriebprode.com
 0.0.0.0 anttitepponen.com
 0.0.0.0 antyear.com
 0.0.0.0 anuraclo.com
@@ -3886,6 +3893,7 @@
 0.0.0.0 biitlesandbugs.com
 0.0.0.0 bijkit.top
 0.0.0.0 bikbokwien.at
+0.0.0.0 bike-az.com
 0.0.0.0 bike-blissful.com
 0.0.0.0 bike-components-de.com
 0.0.0.0 bike-cube.com
@@ -9741,6 +9749,7 @@
 0.0.0.0 efin-lening.com
 0.0.0.0 efitious.top
 0.0.0.0 efkin.xyz
+0.0.0.0 efoldvibe.com
 0.0.0.0 efs-handel.de
 0.0.0.0 efugaad.schimmelpeter.cz
 0.0.0.0 eg-hofheim.de
@@ -9948,6 +9957,7 @@
 0.0.0.0 elektriker.lindens.at
 0.0.0.0 elektriker.pavlik24.at
 0.0.0.0 elektriker7d.at
+0.0.0.0 elektrikerwien.com
 0.0.0.0 elektro-achtor.shop
 0.0.0.0 elektro-bechtle.de
 0.0.0.0 elektro-bohmer.com
@@ -10206,6 +10216,7 @@
 0.0.0.0 enblinvest.com
 0.0.0.0 encantadori.com
 0.0.0.0 encephalo.top
+0.0.0.0 enchanted-lights.com
 0.0.0.0 enchantravel.com
 0.0.0.0 enchic.store
 0.0.0.0 encompassjewelry.com
@@ -11092,6 +11103,7 @@
 0.0.0.0 fahrradradde.com
 0.0.0.0 fahrradriese.de
 0.0.0.0 fahrradrottstock.de
+0.0.0.0 fahrradschlauche.com
 0.0.0.0 fahrradskiwebsite.com
 0.0.0.0 fahrradspab.com
 0.0.0.0 fahrradsparpark.de
@@ -13240,6 +13252,7 @@
 0.0.0.0 gartentrend.shop
 0.0.0.0 gartenundhausmeisterservice.de
 0.0.0.0 gartenundwerkzeug.com
+0.0.0.0 gartenvero.myshopify.com
 0.0.0.0 gartenweltdeutsch.com
 0.0.0.0 gartenwerkzeugeprofi.com
 0.0.0.0 gartenzauberwelt.shop
@@ -13656,6 +13669,7 @@
 0.0.0.0 gialuron-inno.shop
 0.0.0.0 giaohangde.shop
 0.0.0.0 giardinoambienti.com
+0.0.0.0 giardinotoolpro.com
 0.0.0.0 giashopx.com
 0.0.0.0 gideonsarmymusic.com
 0.0.0.0 giebel-motorgeraetekg.de
@@ -15524,6 +15538,7 @@
 0.0.0.0 herzmitliebe.de
 0.0.0.0 herzogberlin.de
 0.0.0.0 herzstil.de
+0.0.0.0 herzstueckwien.com
 0.0.0.0 hesdca.store
 0.0.0.0 heshengd.com
 0.0.0.0 hesidate.com
@@ -18955,6 +18970,7 @@
 0.0.0.0 kochgenusswelt.shop
 0.0.0.0 kochhand.com
 0.0.0.0 kochkunsq.de
+0.0.0.0 kochkunst.store
 0.0.0.0 kochrela.com
 0.0.0.0 kochtails.shop
 0.0.0.0 kochtech.shop
@@ -20458,6 +20474,7 @@
 0.0.0.0 livingussite.com
 0.0.0.0 livingwallstapeten.com
 0.0.0.0 livinmillep.com
+0.0.0.0 livipeu2026.shop
 0.0.0.0 livoka.se
 0.0.0.0 livomoes.shop
 0.0.0.0 livorentino.com
@@ -20865,6 +20882,7 @@
 0.0.0.0 lucidtoysde.shop
 0.0.0.0 luciedekor.de
 0.0.0.0 lucielauras.com
+0.0.0.0 luciell.com
 0.0.0.0 lucieperrot.com
 0.0.0.0 lucifertech.com
 0.0.0.0 lucimen.com
@@ -21911,6 +21929,7 @@
 0.0.0.0 medshopcpl.com
 0.0.0.0 medsi.fr
 0.0.0.0 medsinfoshop.com
+0.0.0.0 medunakbaubrennholz.com
 0.0.0.0 medymarkt.live
 0.0.0.0 medzrezeptfrei.com
 0.0.0.0 meefard.com
@@ -22015,6 +22034,7 @@
 0.0.0.0 meineprojektoren.com
 0.0.0.0 meinesafebox.com
 0.0.0.0 meinetiermarken.at
+0.0.0.0 meinezimmerpflanzen.com
 0.0.0.0 meinfahrradstore.com
 0.0.0.0 meinfischor.shop
 0.0.0.0 meingartenhimmel.de
@@ -22478,6 +22498,7 @@
 0.0.0.0 mindaro.de
 0.0.0.0 mindinsole.com
 0.0.0.0 mindmetric.ai
+0.0.0.0 mindorbittest.com
 0.0.0.0 mineonepro.com
 0.0.0.0 miners-profitfx.com
 0.0.0.0 mineshoop.com
@@ -22676,6 +22697,7 @@
 0.0.0.0 mml-container.de
 0.0.0.0 mmontagnet.com
 0.0.0.0 mmoyoprop.com
+0.0.0.0 mmsangnei.com
 0.0.0.0 mmtaccessibility.com
 0.0.0.0 mmwggm.top
 0.0.0.0 mmydcnz.com
@@ -24643,6 +24665,7 @@
 0.0.0.0 novirastore.com
 0.0.0.0 novo-consult.com
 0.0.0.0 novolo.shop
+0.0.0.0 novumgroup.uk
 0.0.0.0 now.illegalstore.xyz
 0.0.0.0 nowadayse.com
 0.0.0.0 nowbuyb.com
@@ -24798,6 +24821,7 @@
 0.0.0.0 oakdalerotary.org
 0.0.0.0 oakfieldy.com
 0.0.0.0 oakgetloft.com
+0.0.0.0 oakmynest.com
 0.0.0.0 oakprimefinance.com
 0.0.0.0 oamteqit.com
 0.0.0.0 oandini.com
@@ -25907,6 +25931,7 @@
 0.0.0.0 oueintegral.com
 0.0.0.0 oufyshop.shop
 0.0.0.0 ouistiprix.shop
+0.0.0.0 oukansip.com
 0.0.0.0 ouku.com
 0.0.0.0 oulinaturashop.com
 0.0.0.0 ououtdoorpro.com
@@ -26527,6 +26552,7 @@
 0.0.0.0 pdfaid.com
 0.0.0.0 pdfgo.co
 0.0.0.0 pdfguru.com
+0.0.0.0 pdfhint.com
 0.0.0.0 pdfhouse.com
 0.0.0.0 pdfleader.com
 0.0.0.0 pdfmaster.app
@@ -26822,6 +26848,7 @@
 0.0.0.0 pfotegws.de
 0.0.0.0 pfoten-traum.com
 0.0.0.0 pfotendepot.com
+0.0.0.0 pfotenfamile.de
 0.0.0.0 pfotenfans.com
 0.0.0.0 pfotenglanz.shop
 0.0.0.0 pfotengut.de
@@ -29578,7 +29605,6 @@
 0.0.0.0 ronald-schminke.de
 0.0.0.0 ronaldjpnmann.shop
 0.0.0.0 ronaldreddingwall.com
-0.0.0.0 roncartoons.de
 0.0.0.0 rondamalabe.com
 0.0.0.0 rongbinlinadornmentdesignc.com
 0.0.0.0 roninsinger.org
@@ -29979,6 +30005,7 @@
 0.0.0.0 sageartatelier.com
 0.0.0.0 sagemaster.io
 0.0.0.0 sagenevada.org
+0.0.0.0 sagewerkdumler.com
 0.0.0.0 sagitario-travel.com
 0.0.0.0 sagstern.com
 0.0.0.0 sahanddh.com
@@ -31131,6 +31158,7 @@
 0.0.0.0 sfashionc.com
 0.0.0.0 sfaswimwearnew.com
 0.0.0.0 sfaxcrypto.net
+0.0.0.0 sfkgate.de
 0.0.0.0 sfraldruko.at
 0.0.0.0 sfswimheaven.com
 0.0.0.0 sfzev.de
@@ -34920,6 +34948,7 @@
 0.0.0.0 tiere.at
 0.0.0.0 tierfriedhof-kamps.de
 0.0.0.0 tiergeschenk.com
+0.0.0.0 tiergurt.com
 0.0.0.0 tierhandlungszuchter.com
 0.0.0.0 tierheimweisz.com
 0.0.0.0 tierleckerli.com
@@ -35531,6 +35560,7 @@
 0.0.0.0 tpugilismf.lol
 0.0.0.0 tpxsia.com
 0.0.0.0 tqdjywjx.shop
+0.0.0.0 tqkfdmzj.shop
 0.0.0.0 tr-handschuho.shop
 0.0.0.0 trabo-garten.de
 0.0.0.0 tracdataf.com
@@ -35922,6 +35952,7 @@
 0.0.0.0 tryglamory.de
 0.0.0.0 tryglycogenplus.com
 0.0.0.0 tryhealthbar.shop
+0.0.0.0 tryhomezone.com
 0.0.0.0 tryinnerly.com
 0.0.0.0 trykinoko.co
 0.0.0.0 trykiyao.com
@@ -38097,6 +38128,7 @@
 0.0.0.0 waterfinder.co.za
 0.0.0.0 waterjakehub.com
 0.0.0.0 waterkant.shop
+0.0.0.0 waterkocher.com
 0.0.0.0 watermotionod.com
 0.0.0.0 waterparkdays.com
 0.0.0.0 watersdresses.shop
@@ -38763,6 +38795,7 @@
 0.0.0.0 wjarviiz.com
 0.0.0.0 wjfsports.com
 0.0.0.0 wkkpoo.fun
+0.0.0.0 wko-registrierung.com
 0.0.0.0 wko.com
 0.0.0.0 wlamazon.com
 0.0.0.0 wlidato.shop
@@ -39085,6 +39118,7 @@
 0.0.0.0 wvvw.barnking-volksbanlk-at.site
 0.0.0.0 ww12.pricesthese.com
 0.0.0.0 ww2-gv.bmf-at.com
+0.0.0.0 ww25.drmartenswien.at
 0.0.0.0 ww7.finotive.net
 0.0.0.0 wwb.sneakerz2020.com
 0.0.0.0 wwd.bags2020c.cz

@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-04 08:00:47 UTC
+# Last update: 2026-12-05 07:58:39 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       39975
+# Total valid domains:       40009
 # Duplicate entries removed: 8
 # Invalid lines filtered:    6
 # -------------------------------------------
@@ -76,6 +76,7 @@
 ||247safegenerics.com^
 ||24apothecary.com^
 ||24autopartsmaster.com^
+||24bauhandwerkerfabrik.com^
 ||24bitcoinexchange.com^
 ||24builds.com^
 ||24canadianbest.com^
@@ -638,7 +639,9 @@
 ||agriandindusupply.com^
 ||agribean.com^
 ||agricolaindustrial.com^
+||agricolesmachines.com^
 ||agriculturi.com^
+||agrigrovemart.com^
 ||agrimodul.com^
 ||agrimodul.de^
 ||agrindux.com^
@@ -660,6 +663,7 @@
 ||ahealthcare.online^
 ||ahearoursong.com^
 ||ahlamgadgets.com^
+||ahoora24.com^
 ||ahtaidu.com^
 ||ahtavin.com^
 ||ahyokaboutique.com^
@@ -874,6 +878,7 @@
 ||alfresseatosummit.com^
 ||alfurnitu.space^
 ||alfurniture.space^
+||algenmenzkzh.shop^
 ||alghalgan.com^
 ||algopro.us^
 ||algoproversion.com^
@@ -1051,6 +1056,7 @@
 ||alpen-schlaf.com^
 ||alpen-vest.com^
 ||alpenberg.at^
+||alpenbergkredit.at^
 ||alpenbestsattel.com^
 ||alpenfaser.de^
 ||alpenfluss.at^
@@ -1549,6 +1555,7 @@
 ||antonjuul.com^
 ||antrag-kredite-sofort.com^
 ||antriebdiscount.de^
+||antriebprode.com^
 ||anttitepponen.com^
 ||antyear.com^
 ||anuraclo.com^
@@ -3897,6 +3904,7 @@
 ||biitlesandbugs.com^
 ||bijkit.top^
 ||bikbokwien.at^
+||bike-az.com^
 ||bike-blissful.com^
 ||bike-components-de.com^
 ||bike-cube.com^
@@ -9752,6 +9760,7 @@
 ||efin-lening.com^
 ||efitious.top^
 ||efkin.xyz^
+||efoldvibe.com^
 ||efs-handel.de^
 ||efugaad.schimmelpeter.cz^
 ||eg-hofheim.de^
@@ -9959,6 +9968,7 @@
 ||elektriker.lindens.at^
 ||elektriker.pavlik24.at^
 ||elektriker7d.at^
+||elektrikerwien.com^
 ||elektro-achtor.shop^
 ||elektro-bechtle.de^
 ||elektro-bohmer.com^
@@ -10217,6 +10227,7 @@
 ||enblinvest.com^
 ||encantadori.com^
 ||encephalo.top^
+||enchanted-lights.com^
 ||enchantravel.com^
 ||enchic.store^
 ||encompassjewelry.com^
@@ -11103,6 +11114,7 @@
 ||fahrradradde.com^
 ||fahrradriese.de^
 ||fahrradrottstock.de^
+||fahrradschlauche.com^
 ||fahrradskiwebsite.com^
 ||fahrradspab.com^
 ||fahrradsparpark.de^
@@ -13251,6 +13263,7 @@
 ||gartentrend.shop^
 ||gartenundhausmeisterservice.de^
 ||gartenundwerkzeug.com^
+||gartenvero.myshopify.com^
 ||gartenweltdeutsch.com^
 ||gartenwerkzeugeprofi.com^
 ||gartenzauberwelt.shop^
@@ -13667,6 +13680,7 @@
 ||gialuron-inno.shop^
 ||giaohangde.shop^
 ||giardinoambienti.com^
+||giardinotoolpro.com^
 ||giashopx.com^
 ||gideonsarmymusic.com^
 ||giebel-motorgeraetekg.de^
@@ -15535,6 +15549,7 @@
 ||herzmitliebe.de^
 ||herzogberlin.de^
 ||herzstil.de^
+||herzstueckwien.com^
 ||hesdca.store^
 ||heshengd.com^
 ||hesidate.com^
@@ -18966,6 +18981,7 @@
 ||kochgenusswelt.shop^
 ||kochhand.com^
 ||kochkunsq.de^
+||kochkunst.store^
 ||kochrela.com^
 ||kochtails.shop^
 ||kochtech.shop^
@@ -20469,6 +20485,7 @@
 ||livingussite.com^
 ||livingwallstapeten.com^
 ||livinmillep.com^
+||livipeu2026.shop^
 ||livoka.se^
 ||livomoes.shop^
 ||livorentino.com^
@@ -20876,6 +20893,7 @@
 ||lucidtoysde.shop^
 ||luciedekor.de^
 ||lucielauras.com^
+||luciell.com^
 ||lucieperrot.com^
 ||lucifertech.com^
 ||lucimen.com^
@@ -21922,6 +21940,7 @@
 ||medshopcpl.com^
 ||medsi.fr^
 ||medsinfoshop.com^
+||medunakbaubrennholz.com^
 ||medymarkt.live^
 ||medzrezeptfrei.com^
 ||meefard.com^
@@ -22026,6 +22045,7 @@
 ||meineprojektoren.com^
 ||meinesafebox.com^
 ||meinetiermarken.at^
+||meinezimmerpflanzen.com^
 ||meinfahrradstore.com^
 ||meinfischor.shop^
 ||meingartenhimmel.de^
@@ -22489,6 +22509,7 @@
 ||mindaro.de^
 ||mindinsole.com^
 ||mindmetric.ai^
+||mindorbittest.com^
 ||mineonepro.com^
 ||miners-profitfx.com^
 ||mineshoop.com^
@@ -22687,6 +22708,7 @@
 ||mml-container.de^
 ||mmontagnet.com^
 ||mmoyoprop.com^
+||mmsangnei.com^
 ||mmtaccessibility.com^
 ||mmwggm.top^
 ||mmydcnz.com^
@@ -24654,6 +24676,7 @@
 ||novirastore.com^
 ||novo-consult.com^
 ||novolo.shop^
+||novumgroup.uk^
 ||now.illegalstore.xyz^
 ||nowadayse.com^
 ||nowbuyb.com^
@@ -24809,6 +24832,7 @@
 ||oakdalerotary.org^
 ||oakfieldy.com^
 ||oakgetloft.com^
+||oakmynest.com^
 ||oakprimefinance.com^
 ||oamteqit.com^
 ||oandini.com^
@@ -25918,6 +25942,7 @@
 ||oueintegral.com^
 ||oufyshop.shop^
 ||ouistiprix.shop^
+||oukansip.com^
 ||ouku.com^
 ||oulinaturashop.com^
 ||ououtdoorpro.com^
@@ -26538,6 +26563,7 @@
 ||pdfaid.com^
 ||pdfgo.co^
 ||pdfguru.com^
+||pdfhint.com^
 ||pdfhouse.com^
 ||pdfleader.com^
 ||pdfmaster.app^
@@ -26833,6 +26859,7 @@
 ||pfotegws.de^
 ||pfoten-traum.com^
 ||pfotendepot.com^
+||pfotenfamile.de^
 ||pfotenfans.com^
 ||pfotenglanz.shop^
 ||pfotengut.de^
@@ -29589,7 +29616,6 @@
 ||ronald-schminke.de^
 ||ronaldjpnmann.shop^
 ||ronaldreddingwall.com^
-||roncartoons.de^
 ||rondamalabe.com^
 ||rongbinlinadornmentdesignc.com^
 ||roninsinger.org^
@@ -29990,6 +30016,7 @@
 ||sageartatelier.com^
 ||sagemaster.io^
 ||sagenevada.org^
+||sagewerkdumler.com^
 ||sagitario-travel.com^
 ||sagstern.com^
 ||sahanddh.com^
@@ -31142,6 +31169,7 @@
 ||sfashionc.com^
 ||sfaswimwearnew.com^
 ||sfaxcrypto.net^
+||sfkgate.de^
 ||sfraldruko.at^
 ||sfswimheaven.com^
 ||sfzev.de^
@@ -34931,6 +34959,7 @@
 ||tiere.at^
 ||tierfriedhof-kamps.de^
 ||tiergeschenk.com^
+||tiergurt.com^
 ||tierhandlungszuchter.com^
 ||tierheimweisz.com^
 ||tierleckerli.com^
@@ -35542,6 +35571,7 @@
 ||tpugilismf.lol^
 ||tpxsia.com^
 ||tqdjywjx.shop^
+||tqkfdmzj.shop^
 ||tr-handschuho.shop^
 ||trabo-garten.de^
 ||tracdataf.com^
@@ -35933,6 +35963,7 @@
 ||tryglamory.de^
 ||tryglycogenplus.com^
 ||tryhealthbar.shop^
+||tryhomezone.com^
 ||tryinnerly.com^
 ||trykinoko.co^
 ||trykiyao.com^
@@ -38108,6 +38139,7 @@
 ||waterfinder.co.za^
 ||waterjakehub.com^
 ||waterkant.shop^
+||waterkocher.com^
 ||watermotionod.com^
 ||waterparkdays.com^
 ||watersdresses.shop^
@@ -38774,6 +38806,7 @@
 ||wjarviiz.com^
 ||wjfsports.com^
 ||wkkpoo.fun^
+||wko-registrierung.com^
 ||wko.com^
 ||wlamazon.com^
 ||wlidato.shop^
@@ -39096,6 +39129,7 @@
 ||wvvw.barnking-volksbanlk-at.site^
 ||ww12.pricesthese.com^
 ||ww2-gv.bmf-at.com^
+||ww25.drmartenswien.at^
 ||ww7.finotive.net^
 ||wwb.sneakerz2020.com^
 ||wwd.bags2020c.cz^
