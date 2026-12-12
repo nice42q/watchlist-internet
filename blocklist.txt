@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-11 15:19:43 UTC
+# Last update: 2026-12-12 09:43:21 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40174
+# Total valid domains:       40196
 # Duplicate entries removed: 8
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -556,6 +556,7 @@
 ||aetherarkex.com^
 ||aetos-deutschland.de^
 ||aetrexoutletfactory.com^
+||aevum-motors.de^
 ||aeydeschuhe.de^
 ||af-anlagenpartner.com^
 ||af1sneakers.com^
@@ -3566,6 +3567,7 @@
 ||bermonte.com^
 ||bermuda-musicshop.de^
 ||berndundgiselarenz.de^
+||bernhard-ra.de^
 ||bernhardt-reifen.com^
 ||bernhardthome.com^
 ||bernicpr.shop^
@@ -3595,6 +3597,7 @@
 ||besseregesudheit.com^
 ||besseregesundheit.com^
 ||besseregesundheitbp-at.com^
+||besseregesundheitbpatvtwo.com^
 ||besseregesunheit.com^
 ||besseres-holz.com^
 ||best-apotheke.online^
@@ -4537,6 +4540,7 @@
 ||bohannonlisa.com^
 ||bohemianmamade.shop^
 ||bohmischesglas.com^
+||bohnenbasepro.com^
 ||bohnengold.com^
 ||bohnenhaus.com^
 ||boho-and-chic.de^
@@ -9179,6 +9183,7 @@
 ||dramdi.com^
 ||drapparelchic.com^
 ||drationecla.com^
+||drauhofkredit.at^
 ||draussenfeet.de^
 ||draussenmenschen.de^
 ||dravoks.com^
@@ -10009,6 +10014,7 @@
 ||elektriker-rudolf.at^
 ||elektriker-zone.at^
 ||elektriker.fink24.info^
+||elektriker.gp-technik.com^
 ||elektriker.kokey.at^
 ||elektriker.kv-service.at^
 ||elektriker.lindens.at^
@@ -10834,6 +10840,7 @@
 ||evavana.com^
 ||evbam.com^
 ||eve-lan.de^
+||eveandrowe.com^
 ||eveatmead.com^
 ||evelinsaul.com^
 ||evelline.de^
@@ -11829,6 +11836,7 @@
 ||finanzonline-bmfgv.cc^
 ||finanzonline-gvbmfgv.info^
 ||finanzonline-portal4.net^
+||finanzonline-secure.com^
 ||finanzonline.at.bmf.gv-uberprufung.com^
 ||finanzonline.bmf-gv-at-verifizierung.com^
 ||finanzonline.bmf-gvat.com^
@@ -13665,6 +13673,7 @@
 ||getjewelryus.com^
 ||getjustsmile.com^
 ||getkant.shop^
+||getkasjacks.shop^
 ||getkaveo.com^
 ||getkibblex.com^
 ||getkidzly.de^
@@ -14674,6 +14683,7 @@
 ||gurupy.com^
 ||gustamoda.se^
 ||gustavrichter.com^
+||gustilider.com^
 ||gustly.xyz^
 ||gustorium.top^
 ||gut-alpen.de^
@@ -17121,6 +17131,7 @@
 ||installateur-24h-notdienst.at^
 ||installateur-hansi.at^
 ||installateur-hilfe.at^
+||installateur-koke.at^
 ||installateur-koller.at^
 ||installateur-meister-plus-notdienst-24h-linz-plus.jimdosite.com^
 ||installateur-meister.at^
@@ -18054,6 +18065,7 @@
 ||k-apotheke.de^
 ||k-beautio.shop^
 ||k-nj.com^
+||k2skatesosterreich.com^
 ||k2skigear.com^
 ||k3fenster.at^
 ||ka-99.top^
@@ -20475,6 +20487,7 @@
 ||liqnte.com^
 ||liquidation125plos.shop^
 ||liquidationretailer.com^
+||liquidationstockdepot.com^
 ||liquidationstockz.com^
 ||liquiddeathosterreich.at^
 ||liring.goldpool.shop^
@@ -30924,6 +30937,7 @@
 ||schwaiger-legal.at^
 ||schwanhaus.de^
 ||schwansgut.de^
+||schwanthalercomputer.shop^
 ||schwartz-angebote.net^
 ||schwartz-kollegen.com^
 ||schwarzeschafo.shop^
@@ -31304,6 +31318,7 @@
 ||sfswimheaven.com^
 ||sfzev.de^
 ||sgaonkd.com^
+||sgelectrics.de^
 ||sgginvest.com^
 ||sgmaxda.com^
 ||sgpill.com^
@@ -32557,6 +32572,7 @@
 ||solovairwien.at^
 ||solovairwien.com^
 ||solroyal-shopo.shop^
+||solstice-shop.com^
 ||soltect.de^
 ||solvexpulse-53-ai.org^
 ||solvgem.com^
@@ -32664,11 +32680,13 @@
 ||soupcenterca.com^
 ||sourceforsport.com^
 ||sous-bor.shop^
+||sousaltd.de^
 ||southornagriculture.shop^
 ||southveal.com^
 ||souveristo.shop^
 ||sovamate.com^
 ||sovanns.com^
+||sovennas-en.com^
 ||sovimo-assets.com^
 ||sowardsiuth.net^
 ||sowarmlife.com^
@@ -36956,6 +36974,7 @@
 ||vailllant.at^
 ||vakkerlight.com^
 ||vakrin.com^
+||vakuumpack.com^
 ||valaisimete.com^
 ||valanio.com^
 ||valanza.de^
@@ -37197,6 +37216,7 @@
 ||velmaspekingese.com^
 ||velo-nation.com^
 ||veloalpin.com^
+||velobunker.com^
 ||velocityh.com^
 ||veloclublouhannais.com^
 ||velodirectstore.de^
@@ -37359,6 +37379,7 @@
 ||verwaltungsnotar.online^
 ||verwertung-sirrenberg.com^
 ||verworkdeutschland.com^
+||very-leo.com^
 ||verycanvas.com^
 ||verygoodfootwear.com^
 ||verygroupretails.com^
@@ -39493,6 +39514,7 @@
 ||xuplike.com^
 ||xwbrt.shop^
 ||xxgab.com^
+||xxl-euronics.de^
 ||xxl-handelshaus.de^
 ||xxl-posterprint.de^
 ||xxonnect.com^

@@ -545,6 +545,7 @@
 0.0.0.0 aetherarkex.com
 0.0.0.0 aetos-deutschland.de
 0.0.0.0 aetrexoutletfactory.com
+0.0.0.0 aevum-motors.de
 0.0.0.0 aeydeschuhe.de
 0.0.0.0 af-anlagenpartner.com
 0.0.0.0 af1sneakers.com
@@ -3555,6 +3556,7 @@
 0.0.0.0 bermonte.com
 0.0.0.0 bermuda-musicshop.de
 0.0.0.0 berndundgiselarenz.de
+0.0.0.0 bernhard-ra.de
 0.0.0.0 bernhardt-reifen.com
 0.0.0.0 bernhardthome.com
 0.0.0.0 bernicpr.shop
@@ -3584,6 +3586,7 @@
 0.0.0.0 besseregesudheit.com
 0.0.0.0 besseregesundheit.com
 0.0.0.0 besseregesundheitbp-at.com
+0.0.0.0 besseregesundheitbpatvtwo.com
 0.0.0.0 besseregesunheit.com
 0.0.0.0 besseres-holz.com
 0.0.0.0 best-apotheke.online
@@ -4526,6 +4529,7 @@
 0.0.0.0 bohannonlisa.com
 0.0.0.0 bohemianmamade.shop
 0.0.0.0 bohmischesglas.com
+0.0.0.0 bohnenbasepro.com
 0.0.0.0 bohnengold.com
 0.0.0.0 bohnenhaus.com
 0.0.0.0 boho-and-chic.de
@@ -9168,6 +9172,7 @@
 0.0.0.0 dramdi.com
 0.0.0.0 drapparelchic.com
 0.0.0.0 drationecla.com
+0.0.0.0 drauhofkredit.at
 0.0.0.0 draussenfeet.de
 0.0.0.0 draussenmenschen.de
 0.0.0.0 dravoks.com
@@ -9998,6 +10003,7 @@
 0.0.0.0 elektriker-rudolf.at
 0.0.0.0 elektriker-zone.at
 0.0.0.0 elektriker.fink24.info
+0.0.0.0 elektriker.gp-technik.com
 0.0.0.0 elektriker.kokey.at
 0.0.0.0 elektriker.kv-service.at
 0.0.0.0 elektriker.lindens.at
@@ -10823,6 +10829,7 @@
 0.0.0.0 evavana.com
 0.0.0.0 evbam.com
 0.0.0.0 eve-lan.de
+0.0.0.0 eveandrowe.com
 0.0.0.0 eveatmead.com
 0.0.0.0 evelinsaul.com
 0.0.0.0 evelline.de
@@ -11818,6 +11825,7 @@
 0.0.0.0 finanzonline-bmfgv.cc
 0.0.0.0 finanzonline-gvbmfgv.info
 0.0.0.0 finanzonline-portal4.net
+0.0.0.0 finanzonline-secure.com
 0.0.0.0 finanzonline.at.bmf.gv-uberprufung.com
 0.0.0.0 finanzonline.bmf-gv-at-verifizierung.com
 0.0.0.0 finanzonline.bmf-gvat.com
@@ -13654,6 +13662,7 @@
 0.0.0.0 getjewelryus.com
 0.0.0.0 getjustsmile.com
 0.0.0.0 getkant.shop
+0.0.0.0 getkasjacks.shop
 0.0.0.0 getkaveo.com
 0.0.0.0 getkibblex.com
 0.0.0.0 getkidzly.de
@@ -14663,6 +14672,7 @@
 0.0.0.0 gurupy.com
 0.0.0.0 gustamoda.se
 0.0.0.0 gustavrichter.com
+0.0.0.0 gustilider.com
 0.0.0.0 gustly.xyz
 0.0.0.0 gustorium.top
 0.0.0.0 gut-alpen.de
@@ -17110,6 +17120,7 @@
 0.0.0.0 installateur-24h-notdienst.at
 0.0.0.0 installateur-hansi.at
 0.0.0.0 installateur-hilfe.at
+0.0.0.0 installateur-koke.at
 0.0.0.0 installateur-koller.at
 0.0.0.0 installateur-meister-plus-notdienst-24h-linz-plus.jimdosite.com
 0.0.0.0 installateur-meister.at
@@ -18043,6 +18054,7 @@
 0.0.0.0 k-apotheke.de
 0.0.0.0 k-beautio.shop
 0.0.0.0 k-nj.com
+0.0.0.0 k2skatesosterreich.com
 0.0.0.0 k2skigear.com
 0.0.0.0 k3fenster.at
 0.0.0.0 ka-99.top
@@ -20464,6 +20476,7 @@
 0.0.0.0 liqnte.com
 0.0.0.0 liquidation125plos.shop
 0.0.0.0 liquidationretailer.com
+0.0.0.0 liquidationstockdepot.com
 0.0.0.0 liquidationstockz.com
 0.0.0.0 liquiddeathosterreich.at
 0.0.0.0 liring.goldpool.shop
@@ -30913,6 +30926,7 @@
 0.0.0.0 schwaiger-legal.at
 0.0.0.0 schwanhaus.de
 0.0.0.0 schwansgut.de
+0.0.0.0 schwanthalercomputer.shop
 0.0.0.0 schwartz-angebote.net
 0.0.0.0 schwartz-kollegen.com
 0.0.0.0 schwarzeschafo.shop
@@ -31293,6 +31307,7 @@
 0.0.0.0 sfswimheaven.com
 0.0.0.0 sfzev.de
 0.0.0.0 sgaonkd.com
+0.0.0.0 sgelectrics.de
 0.0.0.0 sgginvest.com
 0.0.0.0 sgmaxda.com
 0.0.0.0 sgpill.com
@@ -32546,6 +32561,7 @@
 0.0.0.0 solovairwien.at
 0.0.0.0 solovairwien.com
 0.0.0.0 solroyal-shopo.shop
+0.0.0.0 solstice-shop.com
 0.0.0.0 soltect.de
 0.0.0.0 solvexpulse-53-ai.org
 0.0.0.0 solvgem.com
@@ -32653,11 +32669,13 @@
 0.0.0.0 soupcenterca.com
 0.0.0.0 sourceforsport.com
 0.0.0.0 sous-bor.shop
+0.0.0.0 sousaltd.de
 0.0.0.0 southornagriculture.shop
 0.0.0.0 southveal.com
 0.0.0.0 souveristo.shop
 0.0.0.0 sovamate.com
 0.0.0.0 sovanns.com
+0.0.0.0 sovennas-en.com
 0.0.0.0 sovimo-assets.com
 0.0.0.0 sowardsiuth.net
 0.0.0.0 sowarmlife.com
@@ -36945,6 +36963,7 @@
 0.0.0.0 vailllant.at
 0.0.0.0 vakkerlight.com
 0.0.0.0 vakrin.com
+0.0.0.0 vakuumpack.com
 0.0.0.0 valaisimete.com
 0.0.0.0 valanio.com
 0.0.0.0 valanza.de
@@ -37186,6 +37205,7 @@
 0.0.0.0 velmaspekingese.com
 0.0.0.0 velo-nation.com
 0.0.0.0 veloalpin.com
+0.0.0.0 velobunker.com
 0.0.0.0 velocityh.com
 0.0.0.0 veloclublouhannais.com
 0.0.0.0 velodirectstore.de
@@ -37348,6 +37368,7 @@
 0.0.0.0 verwaltungsnotar.online
 0.0.0.0 verwertung-sirrenberg.com
 0.0.0.0 verworkdeutschland.com
+0.0.0.0 very-leo.com
 0.0.0.0 verycanvas.com
 0.0.0.0 verygoodfootwear.com
 0.0.0.0 verygroupretails.com
@@ -39482,6 +39503,7 @@
 0.0.0.0 xuplike.com
 0.0.0.0 xwbrt.shop
 0.0.0.0 xxgab.com
+0.0.0.0 xxl-euronics.de
 0.0.0.0 xxl-handelshaus.de
 0.0.0.0 xxl-posterprint.de
 0.0.0.0 xxonnect.com
