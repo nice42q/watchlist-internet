@@ -6,18 +6,17 @@
 # [SYSTEM]  Pipeline execution triggered.
 # [SYSTEM]  Starting fetch of the Watchlist Internet database...
 # [SYSTEM]  Delta detected or baseline assets missing. Parsing remote database...
-# [STATS]   Total entries parsed:     40212
+# [STATS]   Total entries parsed:     40274
 # [STATS]   Invalid lines filtered:   7
-# [STATS]   Duplicate lines removed:  8
-# [STATS]   Valid, unique domains:    40196
+# [STATS]   Duplicate lines removed:  7
+# [STATS]   Valid, unique domains:    40259
 # [SYSTEM]  Writing all updated blocklist files...
 # [SYSTEM]  Writing enhanced debug report to debug/blacklist.txt...
 #
 # ------------------------------------------------------------------------------
-# REMOVED DUPLICATE ENTRIES (8)
+# REMOVED DUPLICATE ENTRIES (7)
 # These domains were present multiple times within the source CSV list.
 # ------------------------------------------------------------------------------
-caterpillarosterreich.at
 hanwagosterreich.at
 keenosterreich.com
 martensosterreich.com
