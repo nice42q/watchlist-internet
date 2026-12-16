@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-15 14:05:46 UTC
+# Last update: 2026-12-16 08:40:40 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40259
+# Total valid domains:       40294
 # Duplicate entries removed: 7
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -488,7 +488,10 @@
 ||adrian-beck.de^
 ||adrianacelli.com^
 ||adrianschwaiger.at^
+||adriatelekom.cc^
+||adriatelekom.com^
 ||adriatelekom.net^
+||adriatelekom.org^
 ||adrienwing.com^
 ||ads.birkxsale.com^
 ||ads.salostyle.com^
@@ -2395,6 +2398,7 @@
 ||auto-degno.shop^
 ||auto-ekra.at^
 ||auto-fidan.com^
+||auto-gear-hub.shop^
 ||auto-handel.org^
 ||auto-moll.at^
 ||auto-partshome.com^
@@ -2719,6 +2723,7 @@
 ||babymoovde.shop^
 ||babymoovline.com^
 ||babynetp.shop^
+||babyoasen.com^
 ||babyone.top^
 ||babyonlines.store^
 ||babyphonesde.de^
@@ -2980,6 +2985,7 @@
 ||barsztynhome.com^
 ||bartarcupx.com^
 ||bartekshoeenjoy.com^
+||bartglanz.com^
 ||barth24.com^
 ||bartiesers.de^
 ||bartimeeh.com^
@@ -4173,6 +4179,7 @@
 ||birkenstocksweet.com^
 ||birkenstockur.top^
 ||birkenstoreoutletsale.com^
+||birkentannen.com^
 ||birkesales.com^
 ||birkestores.com^
 ||birkzasle.com^
@@ -4604,6 +4611,7 @@
 ||bonvoue.de^
 ||boobie.at^
 ||boofashion.de^
+||book.umamitravel.com^
 ||bookbigsale.com^
 ||booken.shop^
 ||booking-ibizahouses.com^
@@ -4977,6 +4985,7 @@
 ||brilliantbuildingj.com^
 ||brillo.at^
 ||brimes.de^
+||brinex.io^
 ||bringadharav.com^
 ||bringwish.com^
 ||brinkmann-reifen.com^
@@ -5413,6 +5422,7 @@
 ||cabbagepets.com^
 ||cabeia.com^
 ||cabergbrema.com^
+||cabin-comfort-co.shop^
 ||cable-scheune.com^
 ||cableaaccessoriessale.store^
 ||cablebyteccs.com^
@@ -5652,6 +5662,7 @@
 ||captainboot.de^
 ||capttion.top^
 ||capvest-consulting.com^
+||car-care-nest.shop^
 ||car-related.com^
 ||caraboo.at^
 ||caracesse.com^
@@ -7769,6 +7780,7 @@
 ||dasedeal.com^
 ||dasegelgeschaft.com^
 ||dasfurnilux.myshopify.com^
+||dash-drive-gear.shop^
 ||dashausderjuwelenosterreich.com^
 ||dashausderueberzuene.com^
 ||dashdeals.de^
@@ -9294,6 +9306,7 @@
 ||drinkwineshop.com^
 ||dripconfirmed.co.uk^
 ||dritanalselastore.com^
+||drive-essentials.shop^
 ||drive-max.de^
 ||drivedressy.shop^
 ||driveeliteparts.com^
@@ -9909,6 +9922,7 @@
 ||eisenhart.at^
 ||eisenkomplett.com^
 ||eisenwarensale-shop.com^
+||eisenwoge.com^
 ||eishockeyangebot.com^
 ||eisner-kollegen.de^
 ||eisuw.com^
@@ -12257,6 +12271,7 @@
 ||floryclothe.de^
 ||floryday.com^
 ||floslimming.shop^
+||flottmobilis.com^
 ||floveme.com^
 ||flovera.de^
 ||flow-muzic.de^
@@ -14096,6 +14111,7 @@
 ||gobasketballs.com^
 ||goblinkcl.shop^
 ||gocosmeticsurgery.com^
+||godestue.com^
 ||godfashionable.com^
 ||godingor.shop^
 ||godofparis.com^
@@ -14428,6 +14444,7 @@
 ||greenplantpotsde.com^
 ||greenthin.net^
 ||greentuning-de.com^
+||greentuningde.com^
 ||greenvillage-online.de^
 ||greenwealthcryptohub.com^
 ||greenwichwelpen.de^
@@ -15211,6 +15228,7 @@
 ||haute-berlin.de^
 ||hautecouturetaschenreinigung.de^
 ||hautglenz-de.com^
+||hautpflege-experte.de^
 ||hauwuwatch.com^
 ||havaartwork.shop^
 ||havaianasflipflops.at^
@@ -16802,6 +16820,7 @@
 ||idolpanion.com^
 ||idonotlikewait.top^
 ||idpconseil.fr^
+||idvancedclinicals.com^
 ||ie-audit.com^
 ||ieceonstamps.com^
 ||iedustars.com^
@@ -18238,6 +18257,7 @@
 ||kanalreinigung-hilfe.at^
 ||kanaren-shop.com^
 ||kanbiov.shop^
+||kandderstadt.com^
 ||kangaltree.com^
 ||kangaltree.net^
 ||kangarooshoppers.com^
@@ -18858,6 +18878,7 @@
 ||kiuf1.com^
 ||kiwea.shop^
 ||kizaro.de^
+||kizndderstadttrend.com^
 ||kizona-handel.net^
 ||kizorknives.shop^
 ||kizwnbbm.shop^
@@ -19265,6 +19286,7 @@
 ||krafttoolco.com^
 ||kraftwerk-solar.com^
 ||krahforst-anwalt.de^
+||krahforstanwalt.de^
 ||krahforstkanzlei.de^
 ||krahl-container.eu^
 ||krahnstoever-rostock.com^
@@ -23025,6 +23047,7 @@
 ||modellwerkstatt24.com^
 ||modellzubehor.com^
 ||modelsrailroading.com^
+||modeltint.com^
 ||modeltoys-new.com^
 ||modeltoyssale.com^
 ||modeltypesale.com^
@@ -24622,6 +24645,7 @@
 ||nobulosterreich.me^
 ||nocature.top^
 ||nocety.top^
+||nockehauch.com^
 ||noclegipolanczyk.pl^
 ||noemimartinezfont.com^
 ||noerr-mbb.de^
@@ -27264,6 +27288,7 @@
 ||pirycloth.com^
 ||pismaprawne.com^
 ||pista.pk^
+||pit-stop-parts.shop^
 ||pit-vipershop.de^
 ||pitalesboheme.com^
 ||pitaplum.com^
@@ -28130,6 +28155,7 @@
 ||provoguesite.com^
 ||prowar.sixbrowse.shop^
 ||prowerdrivertools.com^
+||prowerkbedarf-de.com^
 ||prowerkparts.com^
 ||prowira.de^
 ||proworkkleidung.com^
@@ -28232,6 +28258,7 @@
 ||puppiesvillagee.com^
 ||puppyrope.shop^
 ||puppyropede.shop^
+||puptailor.com^
 ||pupuuu.com^
 ||purameto.shop^
 ||puraxonlinede.shop^
@@ -28739,6 +28766,7 @@
 ||rastellojulia.com^
 ||rastuxor.at^
 ||rasurkult.shop^
+||rasurplus.com^
 ||ratandboauae.ae^
 ||ratansti.com^
 ||ratataur.com^
@@ -28757,6 +28785,7 @@
 ||raumbauteile.com^
 ||raumduftpflegebedarf.com^
 ||raumnote.de^
+||raumregel.shop^
 ||rauschde.site^
 ||rauter-beck.de^
 ||rave-atelier.com^
@@ -29654,6 +29683,7 @@
 ||ro10.landunk.com^
 ||ro6.landofm.com^
 ||ro9.landunk.com^
+||road-mate-gear.shop^
 ||road-vignette.shop^
 ||roadkultur.de^
 ||roadtrip-camping.com^
@@ -30073,6 +30103,7 @@
 ||rupp-reifenversand.shop^
 ||ruqrsmji.shop^
 ||rureneu.com^
+||ruresole.com^
 ||rushcivilizationmorale.com^
 ||rusin-anwaelte.de^
 ||rusin-recht.de^
@@ -33200,6 +33231,7 @@
 ||staud.clothing^
 ||staud.co.at^
 ||stauddeutschland.com^
+||stauden-gaengo.shop^
 ||stayspicedoutlet.com^
 ||staywild-jewelry.com^
 ||stclik.com^
@@ -33300,6 +33332,7 @@
 ||steyrwies-kredit.at^
 ||steyrwies-online.at^
 ||steyrwies.at^
+||steyrwiesonline.at^
 ||sthorie.com^
 ||sticeetand.com^
 ||stichtroopt.com^
@@ -36272,6 +36305,7 @@
 ||turanzar-reifen.com^
 ||turbagr.com^
 ||turbo-trim.de^
+||turbo-trim.shop^
 ||turbofy.top^
 ||turbojust.com^
 ||turbolidlcraft.com^
@@ -38796,6 +38830,7 @@
 ||whcert.com^
 ||wheatinfall.com^
 ||whecler.top^
+||wheel-works-pro.shop^
 ||wheelgearpro.com^
 ||wheelskit.com^
 ||wheelsprint.com^
