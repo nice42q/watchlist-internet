@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-16 08:40:40 UTC
+# Last update: 2026-12-17 06:02:52 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40294
+# Total valid domains:       40312
 # Duplicate entries removed: 7
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -2962,6 +2962,7 @@
 ||bargnee.com^
 ||barical.top^
 ||baristadiscount.com^
+||baristaro.com^
 ||barkershoes-uk.com^
 ||barkeruk.com^
 ||barki-shop.de^
@@ -8239,6 +8240,7 @@
 ||dekorationsbillig.com^
 ||dekorationsmeister.com^
 ||dekorativeholzprodukte.com^
+||dekorivar.com^
 ||dekoundwand.com^
 ||dekovasen.com^
 ||dekucherabatt.com^
@@ -12152,6 +12154,7 @@
 ||fjoutlets.store^
 ||fk-coincarp.com^
 ||fkindtaschen.top^
+||fkkffcgo.shop^
 ||fkkrga.top^
 ||fkonter.top^
 ||fktde.com^
@@ -13124,6 +13127,7 @@
 ||gadmaster.com^
 ||gadmaster.de^
 ||gaduna.com^
+||gaeksheaven.com^
 ||gaertier.com^
 ||gaestehaus-lasser.at^
 ||gaffelshop.shop^
@@ -13851,6 +13855,7 @@
 ||gigotnote.com^
 ||gihuzt.shop^
 ||giikfire.com^
+||giiksheaven.com^
 ||gilanfarss.com^
 ||gilbert-onlinehandel.com^
 ||gileng.com^
@@ -14129,6 +14134,7 @@
 ||gogrocerymart.com^
 ||gogumus.com^
 ||gohuntsport.myshoplaza.com^
+||gohuos.co^
 ||goingfley.com^
 ||gointoaction.net^
 ||gokartpartsiter.com^
@@ -15165,6 +15171,7 @@
 ||haus-winterfeld.de^
 ||haus.volksbarnk-at.site^
 ||hausannette.de^
+||hausbirkenheim.at-salzburg.at^
 ||hausboot4you.de^
 ||hausbulle.de^
 ||hausdampf.com^
@@ -19505,6 +19512,7 @@
 ||kupendj.top^
 ||kurbelnstore.com^
 ||kureto.top^
+||kurfurstenpassage.de^
 ||kurnat.de^
 ||kurtgeiger-eu.shop^
 ||kurtgeiger-web.com^
@@ -23730,6 +23738,7 @@
 ||myautomotorrad.com^
 ||myavmbox.de^
 ||mybathroomset.com^
+||mybearbricks.de^
 ||mybeautys.de^
 ||myberlinshop.com^
 ||mybestjudymerch.com^
@@ -24195,6 +24204,7 @@
 ||netzteileladen.de^
 ||netzteilenotebook.com^
 ||netzteilshop.net^
+||netzwerkdirekt.de^
 ||neu-fahrradrabatt.com^
 ||neu-karow.de^
 ||neu-netzteil.de^
@@ -26414,6 +26424,7 @@
 ||owendoylellp.com^
 ||owenoble.com^
 ||owernox.myshopify.com^
+||owke.shop^
 ||owkrhql.com^
 ||owner-bike.com^
 ||owner-surf.com^
@@ -28267,6 +28278,7 @@
 ||puregetraenke.com^
 ||pureglowde.com^
 ||pureherbnutri.com^
+||purekaffee.com^
 ||purekicks.de^
 ||pureleide.shop^
 ||pureleiol.shop^
@@ -28463,6 +28475,7 @@
 ||quelltool.com^
 ||quendronal.com^
 ||quesitel.top^
+||quetschgut.com^
 ||queuehi.com^
 ||qugeiso.shop^
 ||qugioa.shop^
@@ -32935,6 +32948,7 @@
 ||spirituosenfest.com^
 ||spirituosenlager.com^
 ||spirituosenrabatt.com^
+||spirkleaf.com^
 ||spirulox.shop^
 ||spitfiregirl.shop^
 ||spitz-ik.at^
@@ -33468,6 +33482,7 @@
 ||store.elmleigha.com^
 ||store.jorbray.com^
 ||store.kestrelby.com^
+||store.kingscrofta.com^
 ||store.kingslora.com^
 ||store.lorvidora.com^
 ||store.mavelimira.com^
@@ -33690,6 +33705,7 @@
 ||sturdymower.com^
 ||sturdyoutside.com^
 ||sturdytechtools.com^
+||sturzfest.com^
 ||stussy--schweiz.com^
 ||stussy-austria.at^
 ||stussy-berlin.de^
@@ -37627,7 +37643,6 @@
 ||vikosiwelpen.com^
 ||viktilabs.shop^
 ||viktilabslabs.shop^
-||viktoriapieper.com^
 ||viktorioundviktor.shop^
 ||vilbridis.com^
 ||vilible.top^
@@ -39076,6 +39091,7 @@
 ||withoution.com^
 ||withoution.net^
 ||withstndridg.com^
+||witteler-maschinen.com^
 ||wittentf.com^
 ||wittenwald.de^
 ||wittman-bekleidung.de^
@@ -39088,6 +39104,7 @@
 ||wjfsports.com^
 ||wkkpoo.fun^
 ||wko-registrierung.com^
+||wko.at-ooe.com^
 ||wko.com^
 ||wlamazon.com^
 ||wlidato.shop^
@@ -39518,6 +39535,7 @@
 ||xlumina.de^
 ||xluminio.shop^
 ||xmadramen.club^
+||xmasbierhub.com^
 ||xmasschmuck.com^
 ||xmb.cc^
 ||xmkkan.info^
