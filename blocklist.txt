@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-17 06:02:52 UTC
+# Last update: 2026-12-18 05:33:45 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40312
+# Total valid domains:       40325
 # Duplicate entries removed: 7
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -3425,6 +3425,7 @@
 ||belmontr.com^
 ||belna.de^
 ||belogistik.de^
+||beloras.de^
 ||belouu.de^
 ||belowbench.net^
 ||belqasimnajat.com^
@@ -10114,6 +10115,7 @@
 ||eleventhi.com^
 ||elevista.de^
 ||elevitestyles.com^
+||elevorlabs.org^
 ||elfashionsale.com^
 ||elfbarsvape.com^
 ||elfenhozo.shop^
@@ -10270,6 +10272,7 @@
 ||emmafrey.ch^
 ||emmagowns.com^
 ||emmaheute.de^
+||emmaitemsztf.shop^
 ||emmajpotts.com^
 ||emmalipp.com^
 ||emmalove.de^
@@ -13339,6 +13342,7 @@
 ||gartenmoebelwelt.com^
 ||gartenmotorgerate.com^
 ||gartenmueller.shop^
+||gartenneu.com^
 ||gartenobstshop.com^
 ||gartenort.de^
 ||gartenova.com^
@@ -15581,6 +15585,7 @@
 ||helsnest.com^
 ||helunes.com^
 ||helvano.ch^
+||helvano.co^
 ||helvaron.shop^
 ||helvetia-glanz.com^
 ||helveticore.capital^
@@ -19636,6 +19641,7 @@
 ||lafirkin.com^
 ||lafkiralya.com^
 ||lafolie88.myshopify.com^
+||lafoliedudiddl.myshopify.com^
 ||lafrican.top^
 ||lafsev.myshopify.com^
 ||lagalanade.shop^
@@ -22253,6 +22259,7 @@
 ||meintechmarkt.com^
 ||meintechnik.de^
 ||meintherapiedecken.de^
+||meintitanox.com^
 ||meinwarenhaus.com^
 ||meirne-bank99-at.site^
 ||meishops.top^
@@ -26086,6 +26093,7 @@
 ||osterreichschuheshop.com^
 ||osterreichschuheshops.com^
 ||ostiair.xyz^
+||ostseebaumhaushotel.de-schleswig-holstein.de^
 ||ostyro.myshopify.com^
 ||osuparva.com^
 ||osuraring.com^
@@ -30831,6 +30839,7 @@
 ||schleifenpolieren.com^
 ||schleifmuehlgasse.at^
 ||schleiftrenntechnik.com^
+||schleswigholstein.org^
 ||schloss-pichler.at^
 ||schloss-rheingau.com^
 ||schloss.pavlik24.at^
@@ -30958,6 +30967,7 @@
 ||schreyer-ra.de^
 ||schroder-dusseldorf.de^
 ||schubert-kanzlei.de^
+||schubert-rechtsberatung.de^
 ||schubert-reifen.com^
 ||schuberthonlines.shop^
 ||schuh-prada.com^
@@ -33114,6 +33124,7 @@
 ||squarespaceshop.com^
 ||squeezetoys.de^
 ||squidcow.com^
+||squishme.de^
 ||squraei.com^
 ||sratimd.com^
 ||src-allgaeu.de^
@@ -33356,6 +33367,7 @@
 ||stiefelvia.com^
 ||stierlines.com^
 ||stiff.garageoven.xyz^
+||stig-international.com^
 ||stihlg.com^
 ||stijn-outlet.com^
 ||stikersik.com^
@@ -36552,6 +36564,7 @@
 ||underarmourosterreich.com^
 ||underarmours-hrvatska.com^
 ||underflowerca.com^
+||underklan.com^
 ||underwearbjornborg.com^
 ||undiesnew.com^
 ||undiesshopus.com^
