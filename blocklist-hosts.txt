@@ -1066,6 +1066,7 @@
 0.0.0.0 alpenlinie.at
 0.0.0.0 alpenmode.com
 0.0.0.0 alpennord.de
+0.0.0.0 alpenovas.com
 0.0.0.0 alpenpellets.pro
 0.0.0.0 alpenpetcare.com
 0.0.0.0 alpenrose-mode.com
@@ -1670,6 +1671,7 @@
 0.0.0.0 app.easycrypto4u.com
 0.0.0.0 app.galaxyfox.io
 0.0.0.0 app.onlinelebenslauf.com
+0.0.0.0 app.plus500trading.org
 0.0.0.0 app.prosperi.academy
 0.0.0.0 app.robex-ai.com
 0.0.0.0 app.ttup-app.com
@@ -1896,6 +1898,7 @@
 0.0.0.0 aromahausnord.shop
 0.0.0.0 aromaticoshop.com
 0.0.0.0 aromaziog.shop
+0.0.0.0 aromeliora.com
 0.0.0.0 aron-handel.de
 0.0.0.0 arosatempus.shop
 0.0.0.0 around-re.com
@@ -2380,6 +2383,7 @@
 0.0.0.0 ausverkauf-ch.com
 0.0.0.0 ausverkaufreich.com
 0.0.0.0 auswahlkleiderschrank.com
+0.0.0.0 auszeit-urlaub.com
 0.0.0.0 aut.grandado.com
 0.0.0.0 aut.oanrp.shop
 0.0.0.0 autfot.shop
@@ -3233,6 +3237,7 @@
 0.0.0.0 bearsuperet.com
 0.0.0.0 beastelektroroller.com
 0.0.0.0 beatatory.top
+0.0.0.0 beatboxe.store
 0.0.0.0 beatricefalck-art.de
 0.0.0.0 beatricesavoy.de
 0.0.0.0 beatusbikes.com
@@ -8117,6 +8122,7 @@
 0.0.0.0 decordew.com
 0.0.0.0 decorevery.com
 0.0.0.0 decoriaharbor.com
+0.0.0.0 decorlisse.shop
 0.0.0.0 decorlivio.com
 0.0.0.0 decorustools.com
 0.0.0.0 decotik.de
@@ -8337,6 +8343,7 @@
 0.0.0.0 dentrotecdeeu.shop
 0.0.0.0 denumo.de
 0.0.0.0 denynear.com
+0.0.0.0 denziva.com
 0.0.0.0 deonline.2021dealsoutlet.com
 0.0.0.0 deonline.2023onlinesale.com
 0.0.0.0 deonline.cheapsale2022.ru
@@ -9219,6 +9226,7 @@
 0.0.0.0 drauhof-online.at
 0.0.0.0 drauhof.at
 0.0.0.0 drauhofkredit.at
+0.0.0.0 drauhofonline.at
 0.0.0.0 draussenfeet.de
 0.0.0.0 draussenmenschen.de
 0.0.0.0 dravoks.com
@@ -9423,6 +9431,7 @@
 0.0.0.0 duftefursie.com
 0.0.0.0 duftenderkaffee.com
 0.0.0.0 duftendkaffee.com
+0.0.0.0 duftgluck.com
 0.0.0.0 duftmond.com
 0.0.0.0 duftraum.shop
 0.0.0.0 duftstern.com
@@ -10085,6 +10094,7 @@
 0.0.0.0 elektrokessmarkt.de
 0.0.0.0 elektroklelimp.com
 0.0.0.0 elektrokueche.de
+0.0.0.0 elektroluftentfeuchter.com
 0.0.0.0 elektromactrade.com
 0.0.0.0 elektromarkt.store
 0.0.0.0 elektronik-handel.com
@@ -10314,6 +10324,7 @@
 0.0.0.0 emulive.top
 0.0.0.0 emuschuhe.at
 0.0.0.0 emx1.vip
+0.0.0.0 emyeliesworldgoods.com
 0.0.0.0 emyeliesworldgoods.shop
 0.0.0.0 en.gromando.com
 0.0.0.0 enantboutique.com
@@ -12188,6 +12199,7 @@
 0.0.0.0 flashangebote.com
 0.0.0.0 flashe.net
 0.0.0.0 flashlightnew.com
+0.0.0.0 flashmart.tyrehav.shop
 0.0.0.0 flashsalefiesta.com
 0.0.0.0 flashsalesport.com
 0.0.0.0 flashum.com
@@ -12207,6 +12219,7 @@
 0.0.0.0 flehmanns.de
 0.0.0.0 fleiming.com
 0.0.0.0 fleischwolfprada.de
+0.0.0.0 flenne.com
 0.0.0.0 flesch-gmbh.de
 0.0.0.0 fleshjacket.com
 0.0.0.0 fleuretc.shop
@@ -12467,6 +12480,7 @@
 0.0.0.0 forstbedarf-blessing.de
 0.0.0.0 forstbetrieb-hildebrand.de
 0.0.0.0 forstbetrieb-rau.de
+0.0.0.0 forstgut24.de
 0.0.0.0 forstpellets.com
 0.0.0.0 forstwirtschaftsholz.com
 0.0.0.0 fortagefundsmgmt.com
@@ -12687,6 +12701,7 @@
 0.0.0.0 frettchen-fun.de
 0.0.0.0 freud-tool.com
 0.0.0.0 freuden-berg.de
+0.0.0.0 freudenblick.store
 0.0.0.0 freudens.de
 0.0.0.0 freudeshau.shop
 0.0.0.0 freudeshaus.de
@@ -14625,6 +14640,7 @@
 0.0.0.0 gruenerdaumon.shop
 0.0.0.0 grueneshandelshaus.de
 0.0.0.0 grueneshandelzhaus.de
+0.0.0.0 gruenfeder.com
 0.0.0.0 gruenland-shop.de
 0.0.0.0 gruenliva.de
 0.0.0.0 gruenstark.de
@@ -15205,6 +15221,7 @@
 0.0.0.0 haushalts-elektro.de
 0.0.0.0 haushalts-fuchs.de
 0.0.0.0 haushalts-hit.de
+0.0.0.0 haushaltsfaser.shop
 0.0.0.0 haushaltsgeraete-hamburg.de
 0.0.0.0 haushaltsgeraete-profis.de
 0.0.0.0 haushaltsgeraete24.at
@@ -15878,6 +15895,7 @@
 0.0.0.0 hitschchio.shop
 0.0.0.0 hitshe.com
 0.0.0.0 hitzehaus.com
+0.0.0.0 hiushaltsreinigung.com
 0.0.0.0 hivasportsl.com
 0.0.0.0 hivehubb.us
 0.0.0.0 hiwaiisurf.com
@@ -16705,6 +16723,7 @@
 0.0.0.0 hydroflaskaustria.com
 0.0.0.0 hydroforming.at
 0.0.0.0 hydrogearworld.com
+0.0.0.0 hydrotonixol.net
 0.0.0.0 hyfhu.com
 0.0.0.0 hygienecareshop.com
 0.0.0.0 hygienedirekt.com
@@ -18316,6 +18335,7 @@
 0.0.0.0 kanzlei-krahforst.de
 0.0.0.0 kanzlei-niva.de
 0.0.0.0 kanzlei-ra.net
+0.0.0.0 kanzlei-rinke.net
 0.0.0.0 kanzlei-roth.org
 0.0.0.0 kanzlei-statz.de
 0.0.0.0 kanzlei-wesseloh-kiel.com
@@ -18445,6 +18465,7 @@
 0.0.0.0 kaufenozemp25mg.com
 0.0.0.0 kauffahrradzubehoer.com
 0.0.0.0 kauffolgen.de
+0.0.0.0 kaufgalerie.com
 0.0.0.0 kaufhaus-ackerlo.shop
 0.0.0.0 kaufhaus-des-westens.com
 0.0.0.0 kaufhaus-pankratz.com
@@ -18475,6 +18496,7 @@
 0.0.0.0 kaufstreetwear.com
 0.0.0.0 kauftruhe.com
 0.0.0.0 kaufuniversum.myshoplaza.com
+0.0.0.0 kaufvorteil.com
 0.0.0.0 kaufyshop.de
 0.0.0.0 kaugeliefgert.com
 0.0.0.0 kaukokiito.top
@@ -19234,6 +19256,7 @@
 0.0.0.0 kompetenzgewinn.at
 0.0.0.0 kompetenzgruppe.at
 0.0.0.0 komponentende.com
+0.0.0.0 koncepta-shop.live
 0.0.0.0 konddymunchen.de
 0.0.0.0 kongoroos.shop
 0.0.0.0 kongrabatt.com
@@ -19336,6 +19359,7 @@
 0.0.0.0 krausmode.de
 0.0.0.0 kraussmedien.de
 0.0.0.0 krauternobst.com
+0.0.0.0 krautkiste.com
 0.0.0.0 kraviso.com
 0.0.0.0 kravqilzemuno.shop
 0.0.0.0 krawattenstore.de
@@ -19620,6 +19644,7 @@
 0.0.0.0 labubumundi.com
 0.0.0.0 labubuofficials.de
 0.0.0.0 laceupshoessales.com
+0.0.0.0 lachfreude.com
 0.0.0.0 lachmann-sc.de
 0.0.0.0 lackeauftragen.com
 0.0.0.0 lackgut.com
@@ -20203,6 +20228,7 @@
 0.0.0.0 lepapierz.top
 0.0.0.0 lepliage.bagsoutletsplus.com
 0.0.0.0 lerenyuki.com
+0.0.0.0 lergwunze.com
 0.0.0.0 lernbeutel.com
 0.0.0.0 lernenalltagsaiten.com
 0.0.0.0 lernerei.at
@@ -20393,6 +20419,7 @@
 0.0.0.0 life-houses.shop
 0.0.0.0 life.yuomyt.com
 0.0.0.0 lifegaugebreeze.at
+0.0.0.0 lifemehrwort.com
 0.0.0.0 lifesable.com
 0.0.0.0 lifesattributes.de
 0.0.0.0 lifestyle-brands-us.com
@@ -20691,6 +20718,7 @@
 0.0.0.0 livipeu2026.shop
 0.0.0.0 livoka.se
 0.0.0.0 livomoes.shop
+0.0.0.0 livorelle.shop
 0.0.0.0 livorentino.com
 0.0.0.0 livoro-deutschland.com
 0.0.0.0 livoza.de
@@ -21690,6 +21718,7 @@
 0.0.0.0 marctissior.shop
 0.0.0.0 marcuweklingboutique.shop
 0.0.0.0 marcveriont.de
+0.0.0.0 marduenal.net
 0.0.0.0 marezcorpq.com
 0.0.0.0 margaretannlynch.com
 0.0.0.0 margareteworm.de
@@ -21795,9 +21824,11 @@
 0.0.0.0 markoljubanovic.com
 0.0.0.0 markt52.shop
 0.0.0.0 marktanhanger.de
+0.0.0.0 marktfundus.com
 0.0.0.0 marktoes.shop
 0.0.0.0 marktplatz-apo.com
 0.0.0.0 marktpro.de
+0.0.0.0 marktwelt24.com
 0.0.0.0 marktzauberbox.com
 0.0.0.0 markvexo-ai.com
 0.0.0.0 markvexo.at
@@ -22131,6 +22162,7 @@
 0.0.0.0 medikamentonlinekaufen.com
 0.0.0.0 medilifescience.com
 0.0.0.0 medimax-center.de
+0.0.0.0 medimax-kiel.de
 0.0.0.0 medinautoes.shop
 0.0.0.0 medinelle.com
 0.0.0.0 mediplus-berlin.de
@@ -24712,6 +24744,7 @@
 0.0.0.0 nolimitsound.de
 0.0.0.0 nolte-autoreifen.shop
 0.0.0.0 nomadboutiqude.shop
+0.0.0.0 nomadvelo.cc
 0.0.0.0 nomaw.de
 0.0.0.0 nomensive.top
 0.0.0.0 nomoya.de
@@ -24776,6 +24809,7 @@
 0.0.0.0 norge-apt.com
 0.0.0.0 norge-ed.com
 0.0.0.0 norgeapotek24.com
+0.0.0.0 noriboutique.com
 0.0.0.0 noricatimber.com
 0.0.0.0 noridloremall.com
 0.0.0.0 norillasports.com
@@ -25165,6 +25199,7 @@
 0.0.0.0 oeiprne.com
 0.0.0.0 oekoranch.de
 0.0.0.0 oekowohn.com
+0.0.0.0 oel-check.com
 0.0.0.0 oelbonus.de
 0.0.0.0 oelfast.com
 0.0.0.0 oelfast.de
@@ -28814,6 +28849,7 @@
 0.0.0.0 rasenmotor.com
 0.0.0.0 rasenritzel.com
 0.0.0.0 rasenrobo.com
+0.0.0.0 rasenrobot.com
 0.0.0.0 rasenshop24.com
 0.0.0.0 rasenstolz.com
 0.0.0.0 rases.work
@@ -30296,6 +30332,7 @@
 0.0.0.0 sagewerkdumler.com
 0.0.0.0 sagitario-travel.com
 0.0.0.0 sagstern.com
+0.0.0.0 saguaro.co.at
 0.0.0.0 sahanddh.com
 0.0.0.0 sahibimnden.com
 0.0.0.0 sahicheezk.com
@@ -33746,6 +33783,7 @@
 0.0.0.0 stuffyinzerslike.com
 0.0.0.0 stuhlebanke.com
 0.0.0.0 stuhleclient.com
+0.0.0.0 stuhlgut.com
 0.0.0.0 stumpf-autoreifen.com
 0.0.0.0 stunning-clothes.shop
 0.0.0.0 stunningmakeupstore.com
@@ -34062,6 +34100,7 @@
 0.0.0.0 supmestar.com
 0.0.0.0 supower.shop
 0.0.0.0 suppenmarkt.com
+0.0.0.0 suppentopf.shop
 0.0.0.0 supplementpharmacies.com
 0.0.0.0 supplierbike.com
 0.0.0.0 supplieroudoor.com
@@ -34533,6 +34572,7 @@
 0.0.0.0 tauschring-neuruppin.de
 0.0.0.0 tavatta.de
 0.0.0.0 tavoloni.myshopify.com
+0.0.0.0 tavreskol.cloud
 0.0.0.0 tawagold.store
 0.0.0.0 taxi-dienst.at
 0.0.0.0 taxiparkp.com
@@ -35129,6 +35169,7 @@
 0.0.0.0 thetennisaccessories.com
 0.0.0.0 thetennisgolf.com
 0.0.0.0 thetennishop.com
+0.0.0.0 theterrapulse.com
 0.0.0.0 thetmstockwellfund.com
 0.0.0.0 thetodayhome.com
 0.0.0.0 thetopsknife.com
@@ -35381,6 +35422,7 @@
 0.0.0.0 tischleren.de
 0.0.0.0 tischlergraz.com
 0.0.0.0 tischprofi.com
+0.0.0.0 tischraum.com
 0.0.0.0 tischsalesshop.com
 0.0.0.0 tischset.at
 0.0.0.0 tischtennisantischundplatte.deals
@@ -35902,6 +35944,7 @@
 0.0.0.0 tr-handschuho.shop
 0.0.0.0 trabo-garten.de
 0.0.0.0 tracdataf.com
+0.0.0.0 tracecheck.com
 0.0.0.0 traceetroutt.com
 0.0.0.0 tracht-aporter.com
 0.0.0.0 trachten-de.shop
@@ -36018,6 +36061,7 @@
 0.0.0.0 tranquildwell.com
 0.0.0.0 tranquilm.com
 0.0.0.0 tranquiltrove.com
+0.0.0.0 transcribe.org
 0.0.0.0 transethylene.com
 0.0.0.0 transferk.com
 0.0.0.0 transformeri.com
@@ -36244,6 +36288,7 @@
 0.0.0.0 truerebuy.com
 0.0.0.0 truevaluepro.com
 0.0.0.0 trulann.com
+0.0.0.0 truly3-unde57.cfd
 0.0.0.0 trumanschuhe.com
 0.0.0.0 trumanschuhe.de
 0.0.0.0 trumerholz-store.shop
@@ -37407,6 +37452,7 @@
 0.0.0.0 veltronglobal.com
 0.0.0.0 veluflex.com
 0.0.0.0 veluna-skin.com
+0.0.0.0 velunestia.com
 0.0.0.0 velvetparfumde.com
 0.0.0.0 velvezev.ru
 0.0.0.0 vema-elektro.de
@@ -37440,6 +37486,7 @@
 0.0.0.0 ventalaurashop.com
 0.0.0.0 ventechatgpt.com
 0.0.0.0 ventilatoroase.myshopify.com
+0.0.0.0 ventilwelt.com
 0.0.0.0 ventrafx.com
 0.0.0.0 ventrary.top
 0.0.0.0 ventumlogistik.com
@@ -38389,10 +38436,12 @@
 0.0.0.0 warehousestocks.com
 0.0.0.0 waren-kontor24.de
 0.0.0.0 waren-welt.com
+0.0.0.0 warenfavorit.com
 0.0.0.0 warenhauswelt.com
 0.0.0.0 warenkurator.com
 0.0.0.0 warenmarkt24.com
 0.0.0.0 warenmax.com
+0.0.0.0 warenportal.com
 0.0.0.0 warenwelt-eu.com
 0.0.0.0 warenweltpro.com
 0.0.0.0 waresco.com
@@ -39213,6 +39262,7 @@
 0.0.0.0 wohndasign.com
 0.0.0.0 wohnelektro.com
 0.0.0.0 wohnello.com
+0.0.0.0 wohnelora.shop
 0.0.0.0 wohnen-diy.com
 0.0.0.0 wohnengeschaft.de
 0.0.0.0 wohnenlinxx.de
@@ -39895,6 +39945,7 @@
 0.0.0.0 yoursafeinvestment.com
 0.0.0.0 yourselffirst.com
 0.0.0.0 yoursportoutfit.com
+0.0.0.0 yourtests.com
 0.0.0.0 yourvintoge.shop
 0.0.0.0 yourzencoach.co
 0.0.0.0 youspeako.top
@@ -40361,6 +40412,7 @@
 0.0.0.0 zvs-stark-saalfeld.de
 0.0.0.0 zwatch-italy.shop
 0.0.0.0 zwclsaablueashe.shop
+0.0.0.0 zweimode.de
 0.0.0.0 zwein-handel.de
 0.0.0.0 zweirad-handel.com
 0.0.0.0 zweiradzentrum.com

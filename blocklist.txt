@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-22 14:17:03 UTC
+# Last update: 2026-12-23 06:12:12 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40392
+# Total valid domains:       40444
 # Duplicate entries removed: 7
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -1077,6 +1077,7 @@
 ||alpenlinie.at^
 ||alpenmode.com^
 ||alpennord.de^
+||alpenovas.com^
 ||alpenpellets.pro^
 ||alpenpetcare.com^
 ||alpenrose-mode.com^
@@ -1681,6 +1682,7 @@
 ||app.easycrypto4u.com^
 ||app.galaxyfox.io^
 ||app.onlinelebenslauf.com^
+||app.plus500trading.org^
 ||app.prosperi.academy^
 ||app.robex-ai.com^
 ||app.ttup-app.com^
@@ -1907,6 +1909,7 @@
 ||aromahausnord.shop^
 ||aromaticoshop.com^
 ||aromaziog.shop^
+||aromeliora.com^
 ||aron-handel.de^
 ||arosatempus.shop^
 ||around-re.com^
@@ -2391,6 +2394,7 @@
 ||ausverkauf-ch.com^
 ||ausverkaufreich.com^
 ||auswahlkleiderschrank.com^
+||auszeit-urlaub.com^
 ||aut.grandado.com^
 ||aut.oanrp.shop^
 ||autfot.shop^
@@ -3244,6 +3248,7 @@
 ||bearsuperet.com^
 ||beastelektroroller.com^
 ||beatatory.top^
+||beatboxe.store^
 ||beatricefalck-art.de^
 ||beatricesavoy.de^
 ||beatusbikes.com^
@@ -8128,6 +8133,7 @@
 ||decordew.com^
 ||decorevery.com^
 ||decoriaharbor.com^
+||decorlisse.shop^
 ||decorlivio.com^
 ||decorustools.com^
 ||decotik.de^
@@ -8348,6 +8354,7 @@
 ||dentrotecdeeu.shop^
 ||denumo.de^
 ||denynear.com^
+||denziva.com^
 ||deonline.2021dealsoutlet.com^
 ||deonline.2023onlinesale.com^
 ||deonline.cheapsale2022.ru^
@@ -9230,6 +9237,7 @@
 ||drauhof-online.at^
 ||drauhof.at^
 ||drauhofkredit.at^
+||drauhofonline.at^
 ||draussenfeet.de^
 ||draussenmenschen.de^
 ||dravoks.com^
@@ -9434,6 +9442,7 @@
 ||duftefursie.com^
 ||duftenderkaffee.com^
 ||duftendkaffee.com^
+||duftgluck.com^
 ||duftmond.com^
 ||duftraum.shop^
 ||duftstern.com^
@@ -10096,6 +10105,7 @@
 ||elektrokessmarkt.de^
 ||elektroklelimp.com^
 ||elektrokueche.de^
+||elektroluftentfeuchter.com^
 ||elektromactrade.com^
 ||elektromarkt.store^
 ||elektronik-handel.com^
@@ -10325,6 +10335,7 @@
 ||emulive.top^
 ||emuschuhe.at^
 ||emx1.vip^
+||emyeliesworldgoods.com^
 ||emyeliesworldgoods.shop^
 ||en.gromando.com^
 ||enantboutique.com^
@@ -12199,6 +12210,7 @@
 ||flashangebote.com^
 ||flashe.net^
 ||flashlightnew.com^
+||flashmart.tyrehav.shop^
 ||flashsalefiesta.com^
 ||flashsalesport.com^
 ||flashum.com^
@@ -12218,6 +12230,7 @@
 ||flehmanns.de^
 ||fleiming.com^
 ||fleischwolfprada.de^
+||flenne.com^
 ||flesch-gmbh.de^
 ||fleshjacket.com^
 ||fleuretc.shop^
@@ -12478,6 +12491,7 @@
 ||forstbedarf-blessing.de^
 ||forstbetrieb-hildebrand.de^
 ||forstbetrieb-rau.de^
+||forstgut24.de^
 ||forstpellets.com^
 ||forstwirtschaftsholz.com^
 ||fortagefundsmgmt.com^
@@ -12698,6 +12712,7 @@
 ||frettchen-fun.de^
 ||freud-tool.com^
 ||freuden-berg.de^
+||freudenblick.store^
 ||freudens.de^
 ||freudeshau.shop^
 ||freudeshaus.de^
@@ -14636,6 +14651,7 @@
 ||gruenerdaumon.shop^
 ||grueneshandelshaus.de^
 ||grueneshandelzhaus.de^
+||gruenfeder.com^
 ||gruenland-shop.de^
 ||gruenliva.de^
 ||gruenstark.de^
@@ -15216,6 +15232,7 @@
 ||haushalts-elektro.de^
 ||haushalts-fuchs.de^
 ||haushalts-hit.de^
+||haushaltsfaser.shop^
 ||haushaltsgeraete-hamburg.de^
 ||haushaltsgeraete-profis.de^
 ||haushaltsgeraete24.at^
@@ -15889,6 +15906,7 @@
 ||hitschchio.shop^
 ||hitshe.com^
 ||hitzehaus.com^
+||hiushaltsreinigung.com^
 ||hivasportsl.com^
 ||hivehubb.us^
 ||hiwaiisurf.com^
@@ -16716,6 +16734,7 @@
 ||hydroflaskaustria.com^
 ||hydroforming.at^
 ||hydrogearworld.com^
+||hydrotonixol.net^
 ||hyfhu.com^
 ||hygienecareshop.com^
 ||hygienedirekt.com^
@@ -18327,6 +18346,7 @@
 ||kanzlei-krahforst.de^
 ||kanzlei-niva.de^
 ||kanzlei-ra.net^
+||kanzlei-rinke.net^
 ||kanzlei-roth.org^
 ||kanzlei-statz.de^
 ||kanzlei-wesseloh-kiel.com^
@@ -18456,6 +18476,7 @@
 ||kaufenozemp25mg.com^
 ||kauffahrradzubehoer.com^
 ||kauffolgen.de^
+||kaufgalerie.com^
 ||kaufhaus-ackerlo.shop^
 ||kaufhaus-des-westens.com^
 ||kaufhaus-pankratz.com^
@@ -18486,6 +18507,7 @@
 ||kaufstreetwear.com^
 ||kauftruhe.com^
 ||kaufuniversum.myshoplaza.com^
+||kaufvorteil.com^
 ||kaufyshop.de^
 ||kaugeliefgert.com^
 ||kaukokiito.top^
@@ -19245,6 +19267,7 @@
 ||kompetenzgewinn.at^
 ||kompetenzgruppe.at^
 ||komponentende.com^
+||koncepta-shop.live^
 ||konddymunchen.de^
 ||kongoroos.shop^
 ||kongrabatt.com^
@@ -19347,6 +19370,7 @@
 ||krausmode.de^
 ||kraussmedien.de^
 ||krauternobst.com^
+||krautkiste.com^
 ||kraviso.com^
 ||kravqilzemuno.shop^
 ||krawattenstore.de^
@@ -19631,6 +19655,7 @@
 ||labubumundi.com^
 ||labubuofficials.de^
 ||laceupshoessales.com^
+||lachfreude.com^
 ||lachmann-sc.de^
 ||lackeauftragen.com^
 ||lackgut.com^
@@ -20214,6 +20239,7 @@
 ||lepapierz.top^
 ||lepliage.bagsoutletsplus.com^
 ||lerenyuki.com^
+||lergwunze.com^
 ||lernbeutel.com^
 ||lernenalltagsaiten.com^
 ||lernerei.at^
@@ -20404,6 +20430,7 @@
 ||life-houses.shop^
 ||life.yuomyt.com^
 ||lifegaugebreeze.at^
+||lifemehrwort.com^
 ||lifesable.com^
 ||lifesattributes.de^
 ||lifestyle-brands-us.com^
@@ -20702,6 +20729,7 @@
 ||livipeu2026.shop^
 ||livoka.se^
 ||livomoes.shop^
+||livorelle.shop^
 ||livorentino.com^
 ||livoro-deutschland.com^
 ||livoza.de^
@@ -21701,6 +21729,7 @@
 ||marctissior.shop^
 ||marcuweklingboutique.shop^
 ||marcveriont.de^
+||marduenal.net^
 ||marezcorpq.com^
 ||margaretannlynch.com^
 ||margareteworm.de^
@@ -21806,9 +21835,11 @@
 ||markoljubanovic.com^
 ||markt52.shop^
 ||marktanhanger.de^
+||marktfundus.com^
 ||marktoes.shop^
 ||marktplatz-apo.com^
 ||marktpro.de^
+||marktwelt24.com^
 ||marktzauberbox.com^
 ||markvexo-ai.com^
 ||markvexo.at^
@@ -22142,6 +22173,7 @@
 ||medikamentonlinekaufen.com^
 ||medilifescience.com^
 ||medimax-center.de^
+||medimax-kiel.de^
 ||medinautoes.shop^
 ||medinelle.com^
 ||mediplus-berlin.de^
@@ -24723,6 +24755,7 @@
 ||nolimitsound.de^
 ||nolte-autoreifen.shop^
 ||nomadboutiqude.shop^
+||nomadvelo.cc^
 ||nomaw.de^
 ||nomensive.top^
 ||nomoya.de^
@@ -24787,6 +24820,7 @@
 ||norge-apt.com^
 ||norge-ed.com^
 ||norgeapotek24.com^
+||noriboutique.com^
 ||noricatimber.com^
 ||noridloremall.com^
 ||norillasports.com^
@@ -25176,6 +25210,7 @@
 ||oeiprne.com^
 ||oekoranch.de^
 ||oekowohn.com^
+||oel-check.com^
 ||oelbonus.de^
 ||oelfast.com^
 ||oelfast.de^
@@ -28825,6 +28860,7 @@
 ||rasenmotor.com^
 ||rasenritzel.com^
 ||rasenrobo.com^
+||rasenrobot.com^
 ||rasenshop24.com^
 ||rasenstolz.com^
 ||rases.work^
@@ -30307,6 +30343,7 @@
 ||sagewerkdumler.com^
 ||sagitario-travel.com^
 ||sagstern.com^
+||saguaro.co.at^
 ||sahanddh.com^
 ||sahibimnden.com^
 ||sahicheezk.com^
@@ -33757,6 +33794,7 @@
 ||stuffyinzerslike.com^
 ||stuhlebanke.com^
 ||stuhleclient.com^
+||stuhlgut.com^
 ||stumpf-autoreifen.com^
 ||stunning-clothes.shop^
 ||stunningmakeupstore.com^
@@ -34073,6 +34111,7 @@
 ||supmestar.com^
 ||supower.shop^
 ||suppenmarkt.com^
+||suppentopf.shop^
 ||supplementpharmacies.com^
 ||supplierbike.com^
 ||supplieroudoor.com^
@@ -34544,6 +34583,7 @@
 ||tauschring-neuruppin.de^
 ||tavatta.de^
 ||tavoloni.myshopify.com^
+||tavreskol.cloud^
 ||tawagold.store^
 ||taxi-dienst.at^
 ||taxiparkp.com^
@@ -35140,6 +35180,7 @@
 ||thetennisaccessories.com^
 ||thetennisgolf.com^
 ||thetennishop.com^
+||theterrapulse.com^
 ||thetmstockwellfund.com^
 ||thetodayhome.com^
 ||thetopsknife.com^
@@ -35392,6 +35433,7 @@
 ||tischleren.de^
 ||tischlergraz.com^
 ||tischprofi.com^
+||tischraum.com^
 ||tischsalesshop.com^
 ||tischset.at^
 ||tischtennisantischundplatte.deals^
@@ -35913,6 +35955,7 @@
 ||tr-handschuho.shop^
 ||trabo-garten.de^
 ||tracdataf.com^
+||tracecheck.com^
 ||traceetroutt.com^
 ||tracht-aporter.com^
 ||trachten-de.shop^
@@ -36029,6 +36072,7 @@
 ||tranquildwell.com^
 ||tranquilm.com^
 ||tranquiltrove.com^
+||transcribe.org^
 ||transethylene.com^
 ||transferk.com^
 ||transformeri.com^
@@ -36255,6 +36299,7 @@
 ||truerebuy.com^
 ||truevaluepro.com^
 ||trulann.com^
+||truly3-unde57.cfd^
 ||trumanschuhe.com^
 ||trumanschuhe.de^
 ||trumerholz-store.shop^
@@ -37418,6 +37463,7 @@
 ||veltronglobal.com^
 ||veluflex.com^
 ||veluna-skin.com^
+||velunestia.com^
 ||velvetparfumde.com^
 ||velvezev.ru^
 ||vema-elektro.de^
@@ -37451,6 +37497,7 @@
 ||ventalaurashop.com^
 ||ventechatgpt.com^
 ||ventilatoroase.myshopify.com^
+||ventilwelt.com^
 ||ventrafx.com^
 ||ventrary.top^
 ||ventumlogistik.com^
@@ -38400,10 +38447,12 @@
 ||warehousestocks.com^
 ||waren-kontor24.de^
 ||waren-welt.com^
+||warenfavorit.com^
 ||warenhauswelt.com^
 ||warenkurator.com^
 ||warenmarkt24.com^
 ||warenmax.com^
+||warenportal.com^
 ||warenwelt-eu.com^
 ||warenweltpro.com^
 ||waresco.com^
@@ -39224,6 +39273,7 @@
 ||wohndasign.com^
 ||wohnelektro.com^
 ||wohnello.com^
+||wohnelora.shop^
 ||wohnen-diy.com^
 ||wohnengeschaft.de^
 ||wohnenlinxx.de^
@@ -39906,6 +39956,7 @@
 ||yoursafeinvestment.com^
 ||yourselffirst.com^
 ||yoursportoutfit.com^
+||yourtests.com^
 ||yourvintoge.shop^
 ||yourzencoach.co^
 ||youspeako.top^
@@ -40372,6 +40423,7 @@
 ||zvs-stark-saalfeld.de^
 ||zwatch-italy.shop^
 ||zwclsaablueashe.shop^
+||zweimode.de^
 ||zwein-handel.de^
 ||zweirad-handel.com^
 ||zweiradzentrum.com^
