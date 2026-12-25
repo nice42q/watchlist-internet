@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-24 06:19:08 UTC
+# Last update: 2026-12-25 06:22:02 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       40468
+# Total valid domains:       40470
 # Duplicate entries removed: 7
 # Invalid lines filtered:    7
 # -------------------------------------------
@@ -9982,6 +9982,7 @@
 ||elamriaa.com^
 ||elaniparis.de^
 ||elanova.eu^
+||elasticky.shop^
 ||elatrell.com^
 ||elbazalijamal.com^
 ||elbmarkt.com^
@@ -13449,6 +13450,7 @@
 ||gastrade.company^
 ||gastro-express.at^
 ||gastro-max-profi.com^
+||gastroausrustung.com^
 ||gastrobedarfmarkt.com^
 ||gastrodeals24de.shop^
 ||gastronomiebedarf24.com^
