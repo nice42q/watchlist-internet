@@ -2,7 +2,7 @@
 # Pi-hole DNS Blocklist: Watchlist Internet
 # Source: https://www.watchlist-internet.at/liste-betruegerischer-shops/csv/
 # Pi-hole Source: https://github.com/nice42q/watchlist-internet
-# Last update: 2026-12-25 06:22:02 UTC
+# Last update: 2026-12-25 14:02:41 UTC
 #
 # --- Analysis statistics for this update ---
 # Total valid domains:       40470
